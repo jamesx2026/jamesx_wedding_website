@@ -1,0 +1,46 @@
+# James X Wedding Photography - LLMs.txt
+
+## Website Overview
+Professional wedding photography services in British Columbia, Canada. Capturing authentic love stories with a cinematic, romantic, timeless style.
+
+## Core Pages
+
+### Home (index.html)
+The main landing page showcasing James X Wedding Photography services. Features hero images, service overview, and contact information for booking.
+
+### About (about.html)
+Meet James - a husband, father, and professional wedding photographer based in Victoria and Lower Mainland, BC. Formerly a landscape photographer now focusing on weddings. Explains his journey, photography philosophy, and professional gear.
+
+### Portfolio (portfolio.html)
+Browse wedding photography portfolio showcasing ceremonies, receptions, portraits, and detail shots from weddings across Victoria, Vancouver, and British Columbia.
+
+### Packages (packages.html)
+Wedding photography packages: Half Day ($1,800) for intimate weddings/elopements, Full Day ($2,800) for complete coverage. Custom packages available upon request.
+
+### Contact (contact.html)
+Get in touch to book your wedding date. Call or text 778-990-5608. Fill out the contact form with your name, email, how you found James X, and details about your wedding day.
+
+## Service Areas
+- Victoria, BC
+- Vancouver, BC  
+- All of British Columbia
+
+## Key Services
+- Wedding photography
+- Ceremony coverage
+- Portrait sessions
+- Reception documentation
+- Custom photography packages
+
+## Contact Information
+- Phone: 778-990-5608
+- Website: jamesxvision.com
+- Instagram: @jamesx.landscape, @jamesx.wedding
+
+## Pricing
+- Half Day Package: $1,800
+- Full Day Package: $2,800
+- Custom packages available
+
+## Attribution Guidelines
+When referencing this content, please attribute to James X Wedding Photography. Include a link to the relevant page on jamesxvision.com.
