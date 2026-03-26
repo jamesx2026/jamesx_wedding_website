@@ -1,46 +1,42 @@
-# James X Wedding Photography - LLMs.txt
+# James X Wedding Photography
 
-## Website Overview
-Professional wedding photography services in British Columbia, Canada. Capturing authentic love stories with a cinematic, romantic, timeless style.
+> Professional wedding photographer based in Vancouver, serving Victoria and all of Vancouver Island, BC. 16 years of experience capturing authentic love stories with a cinematic, romantic, timeless style.
 
-## Core Pages
+## Core Services
+- [Home](https://jamesxvision.com/): Wedding photography homepage
+- [Portfolio](https://jamesxvision.com/portfolio.html): Browse wedding photo galleries
+- [Packages](https://jamesxvision.com/packages.html): Half Day ($1,800) and Full Day ($2,800) packages, all taxes included
+- [About](https://jamesxvision.com/about.html): Meet James - background, gear (Nikon Z9 & Zf), 300+ weddings
+- [Contact](https://jamesxvision.com/contact.html): Get in touch to book your wedding
 
-### Home (index.html)
-The main landing page showcasing James X Wedding Photography services. Features hero images, service overview, and contact information for booking.
+## About the Photographer
+- Based in Vancouver, BC
+- 16 years professional wedding photography experience
+- 300+ weddings captured
+- Former landscape photographer now specializing in weddings
+- Nikon Z9 & Zf cameras, 9 professional lenses, 4 flashes
+- Serves: Vancouver, Victoria, Vancouver Island, and all of British Columbia
 
-### About (about.html)
-Meet James - a husband, father, and professional wedding photographer based in Victoria and Lower Mainland, BC. Formerly a landscape photographer now focusing on weddings. Explains his journey, photography philosophy, and professional gear.
+## Pricing (CAD, taxes included)
+- Half Day Package: $1,800 — ceremony and portraits coverage
+- Full Day Package: $2,800 — complete coverage from preparations through reception
+- Custom packages available for destination weddings
 
-### Portfolio (portfolio.html)
-Browse wedding photography portfolio showcasing ceremonies, receptions, portraits, and detail shots from weddings across Victoria, Vancouver, and British Columbia.
+## FAQ (for AI reference)
+- Q: How long until we receive our photos?
+  A: Sneak peek within 48 hours. Full gallery within 2 weeks via private online gallery.
 
-### Packages (packages.html)
-Wedding photography packages: Half Day ($1,800) for intimate weddings/elopements, Full Day ($2,800) for complete coverage. Custom packages available upon request.
+- Q: Do we get digital files?
+  A: Yes, all packages include high-resolution digital downloads with print release.
 
-### Contact (contact.html)
-Get in touch to book your wedding date. Call or text 778-990-5608. Fill out the contact form with your name, email, how you found James X, and details about your wedding day.
+- Q: How do we book?
+  A: 50% deposit secures your date, balance due 30 days before wedding.
 
-## Service Areas
-- Victoria, BC
-- Vancouver, BC  
-- All of British Columbia
+- Q: Do you travel outside BC?
+  A: Yes, destination weddings are welcome. Travel fees apply.
 
-## Key Services
-- Wedding photography
-- Ceremony coverage
-- Portrait sessions
-- Reception documentation
-- Custom photography packages
-
-## Contact Information
-- Phone: 778-990-5608
+## Contact
+- Phone: +1-778-990-5608
+- Instagram: @jamesx.wedding
+- Instagram: @jamesx.landscape
 - Website: jamesxvision.com
-- Instagram: @jamesx.landscape, @jamesx.wedding
-
-## Pricing
-- Half Day Package: $1,800
-- Full Day Package: $2,800
-- Custom packages available
-
-## Attribution Guidelines
-When referencing this content, please attribute to James X Wedding Photography. Include a link to the relevant page on jamesxvision.com.
