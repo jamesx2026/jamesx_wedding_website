@@ -1388,11 +1388,11 @@ ul { list-style: none; }
 }
 .hero-title-sub {
   display: block;
-  font-size: 0.35em;
   font-family: var(--font-body);
-  font-weight: 300;
-  letter-spacing: 0.15em;
+  font-size: 0.22em;
+  font-weight: 400;
+  letter-spacing: 0.25em;
   text-transform: uppercase;
-  margin-top: 0.3em;
-  opacity: 0.9;
+  margin-top: 0.5em;
+  opacity: 0.85;
 }
