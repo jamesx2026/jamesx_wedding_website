@@ -1388,7 +1388,7 @@ ul { list-style: none; }
 }
 .hero-title-sub {
   display: block;
-  font-family: var(--font-body);
+  font-family: var(--font-sans);
   font-size: 0.22em;
   font-weight: 400;
   letter-spacing: 0.25em;
