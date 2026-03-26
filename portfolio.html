@@ -254,6 +254,8 @@
 <!-- LIGHTBOX -->
 <div class="lightbox" id="lightbox">
   <button class="lightbox-close" id="lightboxClose">&times;</button>
+  <button class="lightbox-prev" id="lightboxPrev">&#10094;</button>
+  <button class="lightbox-next" id="lightboxNext">&#10095;</button>
   <img class="lightbox-img" id="lightboxImg" src="" alt="">
 </div>
 
@@ -317,16 +319,36 @@
   const lightbox = document.getElementById('lightbox');
   const lightboxImg = document.getElementById('lightboxImg');
   const lightboxClose = document.getElementById('lightboxClose');
+  const lightboxPrev = document.getElementById('lightboxPrev');
+  const lightboxNext = document.getElementById('lightboxNext');
+  let currentIndex = 0;
+  const allImages = Array.from(galleryItems).map(item => item.querySelector('img').src);
 
-  galleryItems.forEach(item => {
+  function showImage(index) {
+    if (index < 0) index = allImages.length - 1;
+    if (index >= allImages.length) index = 0;
+    currentIndex = index;
+    lightboxImg.src = allImages[currentIndex];
+  }
+
+  galleryItems.forEach((item, index) => {
     item.addEventListener('click', () => {
       const img = item.querySelector('img');
-      // Use the full-res path: replace thumbnails/ path with photos/
-      const fullSrc = img.src;
-      lightboxImg.src = fullSrc;
+      currentIndex = index;
+      lightboxImg.src = img.src;
       lightbox.classList.add('open');
       document.body.style.overflow = 'hidden';
     });
+  });
+
+  lightboxPrev.addEventListener('click', (e) => {
+    e.stopPropagation();
+    showImage(currentIndex - 1);
+  });
+
+  lightboxNext.addEventListener('click', (e) => {
+    e.stopPropagation();
+    showImage(currentIndex + 1);
   });
 
   lightboxClose.addEventListener('click', () => {
@@ -334,11 +356,14 @@
     document.body.style.overflow = '';
   });
 
-  lightbox.addEventListener('click', (e) => {
-    if (e.target === lightbox) {
+  document.addEventListener('keydown', (e) => {
+    if (!lightbox.classList.contains('open')) return;
+    if (e.key === 'Escape') {
       lightbox.classList.remove('open');
       document.body.style.overflow = '';
     }
+    if (e.key === 'ArrowLeft') showImage(currentIndex - 1);
+    if (e.key === 'ArrowRight') showImage(currentIndex + 1);
   });
 </script>
 
