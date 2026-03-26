@@ -567,6 +567,7 @@ ul { list-style: none; }
   width: 100%;
   aspect-ratio: 3/4;
   object-fit: cover;
+  object-position: 50% 35%;
 }
 
 .about-image-wrap::after {
