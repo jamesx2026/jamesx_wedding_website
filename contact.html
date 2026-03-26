@@ -30,7 +30,7 @@
       "name": "British Columbia"
     },
     "sameAs": [
-      "https://instagram.com/jamesx.landscape",
+      "https://instagram.com/JamesX2016",
       "https://instagram.com/jamesx.wedding"
     ],
     "description": "Professional wedding photographer capturing authentic love stories across Vancouver, Victoria, and Vancouver Island."
@@ -110,11 +110,12 @@
         </div>
         <div class="contact-info-item">
           <p class="contact-info-label">Availability</p>
-          <p class="contact-info-value">2025 &amp; 2026<br>dates filling quickly</p>
+          <p class="contact-info-value" id="contactYearText">Loading...</p>
+<script>document.getElementById('contactYearText').textContent = new Date().getFullYear() + ' & ' + (new Date().getFullYear() + 1) + '<br>dates filling quickly';</script>
         </div>
         <div class="contact-info-item">
           <p class="contact-info-label">Instagram</p>
-          <p class="contact-info-value"><a href="https://instagram.com/jamesx.landscape" target="_blank" rel="noopener">@jamesx.landscape</a></p>
+          <p class="contact-info-value"><a href="https://instagram.com/JamesX2016" target="_blank" rel="noopener">@JamesX2016</a></p>
         </div>
       </div>
 
@@ -179,6 +180,7 @@
 <!-- FOOTER -->
 <footer class="site-footer">
   <p class="footer-logo">James<span>X</span></p>
+  <p style="font-family: var(--font-script); font-size: 1.1rem; color: var(--gold); margin-top: -5px; margin-bottom: 8px;">Wedding Photography</p>
   <p class="footer-tagline">Vancouver &bull; Victoria &bull; British Columbia</p>
   <div class="footer-links">
     <a href="index.html">Home</a>
@@ -189,7 +191,7 @@
     <a href="contact.html">Contact</a>
   </div>
   <div class="footer-social">
-    <a href="https://instagram.com/jamesx.landscape" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://instagram.com/JamesX2016" target="_blank" rel="noopener">Instagram</a>
   </div>
   <p class="footer-copy">&copy; 2024 James X Wedding Photography. All rights reserved.</p>
 </footer>
