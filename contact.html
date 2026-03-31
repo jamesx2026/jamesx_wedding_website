@@ -102,7 +102,7 @@
         </div>
         <div class="contact-info-item">
           <p class="contact-info-label">Email</p>
-          <p class="contact-info-value"><a href="mailto:hello@jamesx.ca">hello@jamesx.ca</a></p>
+          <p class="contact-info-value"><a href="mailto:xzms@outlook.com">xzms@outlook.com</a></p>
         </div>
         <div class="contact-info-item">
           <p class="contact-info-label">Serving</p>
@@ -120,7 +120,7 @@
       </div>
 
       <!-- Contact Form -->
-      <form class="contact-form" id="contactForm" action="https://formspree.io/f/yourformid" method="POST">
+      <form class="contact-form" id="contactForm" action="https://script.google.com/macros/s/AKfycbzNh76tue4AsBSUuFw2aXDUYJ0ZASkQrJscudaYmWMjuHVHKFj7W6V81yG5zahN6UDHFg/exec" method="POST">
 
         <div class="form-group">
           <label for="name">Your Name *</label>
@@ -227,11 +227,10 @@
     try {
       const response = await fetch(action, {
         method: 'POST',
-        body: formData,
-        headers: { 'Accept': 'application/json' }
+        body: formData
       });
 
-      if (response.ok) {
+      if (response.ok || response.status === 200) {
         contactForm.reset();
         formSuccess.style.display = 'block';
         submitBtn.textContent = 'Message Sent!';
