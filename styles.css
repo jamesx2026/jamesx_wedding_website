@@ -1467,7 +1467,7 @@ ul { list-style: none; }
 
 .blog-card-image {
   position: relative;
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 16 / 9;
   overflow: hidden;
   border-radius: 6px;
 }
