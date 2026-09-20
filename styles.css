@@ -473,6 +473,11 @@ ul { list-style: none; }
 .filter-bar { display: none; }
 .portfolio-filter-hint { display: none; }   /* "Filter by category below." subtitle */
 
+/* Breathing room under the "Stories Told" title — the hidden subtitle (60px)
+   and filter bar (50px) used to provide this spacing. Tune to taste:
+   3.5rem ≈ one-and-a-half blank lines below the title. */
+.section--portfolio-gallery .section-title { margin-bottom: 3.5rem; }
+
 /* ─── INTRO SECTION ─── */
 .intro-text {
   background: var(--off-white);
