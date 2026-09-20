@@ -469,8 +469,9 @@ ul { list-style: none; }
 
 /* Portfolio category filters HIDDEN at James's request (Sep 19, 2026).
    All photos now display together in one grid. To bring the category
-   filters back, simply delete this single rule. */
+   filters back, simply delete the two rules below. */
 .filter-bar { display: none; }
+.portfolio-filter-hint { display: none; }   /* "Filter by category below." subtitle */
 
 /* ─── INTRO SECTION ─── */
 .intro-text {
