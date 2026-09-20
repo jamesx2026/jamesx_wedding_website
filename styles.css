@@ -378,36 +378,6 @@ ul { list-style: none; }
 
 .gallery-item:hover img { transform: scale(1.05); }
 
-.gallery-item::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(to top, rgba(0,0,0,0.35) 0%, transparent 50%);
-  opacity: 0;
-  transition: opacity 0.4s;
-}
-
-.gallery-item:hover::after { opacity: 1; }
-
-.gallery-item-label {
-  position: absolute;
-  bottom: 18px; left: 0; right: 0;
-  text-align: center;
-  font-family: var(--font-serif);
-  font-size: 0.9rem;
-  font-style: italic;
-  color: rgba(255,255,255,0.9);
-  z-index: 2;
-  opacity: 0;
-  transform: translateY(10px);
-  transition: opacity 0.4s, transform 0.4s;
-}
-
-.gallery-item:hover .gallery-item-label {
-  opacity: 1;
-  transform: translateY(0);
-}
-
 /* ─── LIGHTBOX ─── */
 .lightbox {
   display: none;
