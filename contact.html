@@ -120,7 +120,7 @@
       </div>
 
       <!-- Contact Form -->
-      <form class="contact-form" id="contactForm" action="https://script.google.com/macros/s/AKfycbzNh76tue4AsBSUuFw2aXDUYJ0ZASkQrJscudaYmWMjuHVHKFj7W6V81yG5zahN6UDHFg/exec" method="POST">
+      <form class="contact-form" id="contactForm" action="/api/contact" method="POST">
 
         <div class="form-group">
           <label for="name">Your Name *</label>
@@ -150,6 +150,12 @@
           <textarea id="message" name="message" rows="5" placeholder="Share a bit about your wedding, your vision, what you're looking for... or just say hello! I read every message personally." required></textarea>
         </div>
 
+        <!-- Bot trap: hidden from people, tempting to bots. Must stay empty. -->
+        <div aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">
+          <label for="company">Company (leave blank)</label>
+          <input type="text" id="company" name="company" tabindex="-1" autocomplete="off">
+        </div>
+
         <button type="submit" class="btn-submit" id="submitBtn">Send Message</button>
 
         <!-- Success message (hidden until a submission is confirmed) -->
@@ -161,7 +167,7 @@
 
         <!-- Error message (hidden until a submission fails) -->
         <div id="formError" style="display:none;background:rgba(180,60,60,0.07);border:1px solid #b4383c;padding:20px 24px;margin-top:10px;">
-          <p style="font-family:var(--font-serif);font-size:1.05rem;color:#8f2d30;font-style:italic;margin-bottom:10px;">
+          <p id="formErrorMessage" style="font-family:var(--font-serif);font-size:1.05rem;color:#8f2d30;font-style:italic;margin-bottom:10px;">
             Sorry — your message couldn't be sent from this form.
           </p>
           <p style="font-family:var(--font-sans);font-size:0.9rem;line-height:1.6;color:var(--charcoal);">
@@ -229,6 +235,7 @@
   const formSuccess = document.getElementById('formSuccess');
   const formError = document.getElementById('formError');
   const formErrorEmail = document.getElementById('formErrorEmail');
+  const formErrorMessage = document.getElementById('formErrorMessage');
 
   if (contactForm) {
     contactForm.addEventListener('submit', async (e) => {
@@ -261,14 +268,20 @@
         encodeURIComponent(subject) + '&body=' + encodeURIComponent(bodyParts);
 
       let sent = false;
+      let serverError = '';
       try {
-        // Apps Script answers a successful POST with a 302; fetch follows it.
+        // Posts to our own origin — the Pages Function forwards it to Apps Script server-side,
+        // so privacy modes / ad blockers can't interfere with the submission.
         const response = await fetch(action, {
           method: 'POST',
           body: data,
+          headers: { 'Accept': 'application/json' },
           redirect: 'follow'
         });
-        sent = response.ok;
+        let result = null;
+        try { result = await response.json(); } catch (err) { result = null; }
+        sent = response.ok && (result === null || result.ok !== false);
+        if (!sent && result && result.error) serverError = result.error;
       } catch (err) {
         sent = false;
       }
@@ -279,6 +292,7 @@
         submitBtn.textContent = 'Message Sent!';
       } else {
         // Never claim success we can't verify — keep the details and offer direct contact
+        if (serverError && formErrorMessage) formErrorMessage.textContent = serverError;
         formError.style.display = 'block';
         submitBtn.textContent = 'Could Not Send';
       }
@@ -287,6 +301,11 @@
       submitBtn.style.opacity = '1';
       setTimeout(() => { submitBtn.textContent = 'Send Message'; }, 6000);
     });
+
+    // No-JS fallback: the Function redirects back here with ?sent=1 or ?error=1
+    const params = new URLSearchParams(window.location.search);
+    if (params.has('sent')) formSuccess.style.display = 'block';
+    if (params.has('error')) formError.style.display = 'block';
   }
 </script>
 
