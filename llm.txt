@@ -106,7 +106,7 @@ Data-source: https://jamesxvision.com/llms.txt
    "type": "Photographer",
    "phone": "+1-778-990-5608",
    "website": "https://jamesxvision.com",
-   "email": "info@jamesxvision.com",
+   "email": "xzms@outlook.com",
    "address": {
      "region": "BC",
      "country": "Canada"
