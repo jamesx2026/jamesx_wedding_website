@@ -467,6 +467,11 @@ ul { list-style: none; }
 
 .filter-btn.active { color: var(--gold); border-color: var(--gold); }
 
+/* Portfolio category filters HIDDEN at James's request (Sep 19, 2026).
+   All photos now display together in one grid. To bring the category
+   filters back, simply delete this single rule. */
+.filter-bar { display: none; }
+
 /* ─── INTRO SECTION ─── */
 .intro-text {
   background: var(--off-white);
