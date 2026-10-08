@@ -1640,7 +1640,7 @@ ul { list-style: none; }
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 16px;
-  margin: 2.5rem 0;
+  margin: 2.5rem -8%;
 }
 .article-photo-pair figure { margin: 0; }
 
