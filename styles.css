@@ -1381,6 +1381,7 @@ ul { list-style: none; }
 }
 
 .blog-card-date {
+  display: none;  /* James: hide dates on blog cards (Oct 7, 2026) */
   font-family: var(--font-sans);
   font-size: 0.65rem;
   font-weight: 300;
