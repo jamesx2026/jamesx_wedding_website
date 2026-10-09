@@ -1612,6 +1612,15 @@ ul { list-style: none; }
   display: block;
   border-radius: 4px;
 }
+
+/* Also apply to bare <figure> tags (used inside pair/triptych divs) */
+.article-body figure { margin: 0; }
+.article-body figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
 .article-photo figcaption {
   font-family: var(--font-sans);
   font-size: 0.78rem;
