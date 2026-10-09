@@ -1643,7 +1643,17 @@ ul { list-style: none; }
   gap: 16px;
   margin: 2.5rem -8%;
 }
-.article-photo-pair figure { margin: 0; }
+.article-photo-pair figure {
+  margin: 0;
+  width: 100%;
+  min-width: 0;
+  display: block;
+}
+.article-photo-pair figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
 
 /* Triptych — 3-up grid for "moment" rows */
 .article-photo-triptych {
@@ -1652,7 +1662,17 @@ ul { list-style: none; }
   gap: 12px;
   margin: 2.5rem 0;
 }
-.article-photo-triptych figure { margin: 0; }
+.article-photo-triptych figure {
+  margin: 0;
+  width: 100%;
+  min-width: 0;
+  display: block;
+}
+.article-photo-triptych figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
 
 /* Misc */
 .article-divider {
