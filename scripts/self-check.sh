@@ -1,6 +1,6 @@
 #!/bin/bash
-# self-check.sh — quick state check for recent jobs
-# Use this when an exec was killed mid-way to see what was completed and what wasn't.
+# self-check.sh — quick state check for recent jobs.
+# Run this when an exec was killed mid-way to see what was completed and what wasn't.
 # Designed to be fast (<5s) and not get OOM-killed.
 
 echo "=== SELF-CHECK: Recent state ==="
