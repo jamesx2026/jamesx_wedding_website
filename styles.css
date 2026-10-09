@@ -1686,3 +1686,8 @@ ul { list-style: none; }
   .article-photo-pair,
   .article-photo-triptych { grid-template-columns: 1fr; }
 }
+
+/* Hide the last 2 blog cards (Oct 8, 2026 - per James) */
+.blog-grid .blog-card:nth-last-child(-n+2) {
+    display: none;
+}
