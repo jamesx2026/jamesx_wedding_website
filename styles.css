@@ -1723,7 +1723,11 @@ ul { list-style: none; }
   .article-body { padding: 50px 6%; }
   .article-photo-full { margin-left: 0; margin-right: 0; }
   .article-photo-pair,
-  .article-photo-triptych { grid-template-columns: 1fr; }
+  .article-photo-triptych { 
+    grid-template-columns: 1fr;
+    margin-left: 0;
+    margin-right: 0;
+  }
 }
 
 /* Hide the last 2 blog cards (Oct 8, 2026 - per James) */
