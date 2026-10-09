@@ -1663,6 +1663,11 @@ ul { list-style: none; }
   height: auto;
   display: block;
 }
+.article-photo-pair figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
 
 /* Triptych — 3-up grid for "moment" rows */
 .article-photo-triptych {
@@ -1675,6 +1680,11 @@ ul { list-style: none; }
   margin: 0;
   width: 100%;
   min-width: 0;
+  display: block;
+}
+.article-photo-triptych figure img {
+  width: 100%;
+  height: auto;
   display: block;
 }
 .article-photo-triptych figure img {
