@@ -1,40 +1,70 @@
-# ── Default Rules ─────────────────────────────
+# Robots.txt for jamesxvision.com
+# AI search engines and crawlers are explicitly allowed.
+
 User-agent: *
-Disallow: /admin/
-Disallow: /login/
-Disallow: /api/
-Disallow: /private/
 Allow: /
 
-# ── OpenAI ─────────────────────────────
+# AI search crawlers
 User-agent: GPTBot
 Allow: /
 
-# ── Anthropic ─────────────────────────
+User-agent: ChatGPT-User
+Allow: /
+
 User-agent: ClaudeBot
 Allow: /
 
-# ── Perplexity ────────────────────────
+User-agent: Claude-Web
+Allow: /
+
 User-agent: PerplexityBot
 Allow: /
 
-# ── Google AI ─────────────────────────
+User-agent: Perplexity-User
+Allow: /
+
 User-agent: Google-Extended
 Allow: /
 
-# ── Meta AI ──────────────────────────
-User-agent: Meta-ExternalAgent
+User-agent: Applebot-Extended
 Allow: /
 
-# ── Chinese AI Crawlers ──────────────────────────
-User-agent: QwenBot
-Allow: /
 User-agent: Bytespider
 Allow: /
-User-agent: Sogou
-Allow: /
-User-agent: BaiduSpider
+
+User-agent: CCBot
 Allow: /
 
-# ── Sitemap ───────────────────────────
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+# Traditional search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+# Sitemap
 Sitemap: https://jamesxvision.com/sitemap.xml
