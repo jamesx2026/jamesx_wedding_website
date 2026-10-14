@@ -1730,7 +1730,4 @@ ul { list-style: none; }
   }
 }
 
-/* Hide the last 2 blog cards (Oct 8, 2026 - per James) */
-.blog-grid .blog-card:nth-last-child(-n+2) {
-    display: none;
-}
+
