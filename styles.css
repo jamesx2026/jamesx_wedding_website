@@ -1615,6 +1615,18 @@ ul { list-style: none; }
 
 /* Also apply to bare <figure> tags (used inside pair/triptych divs) */
 .article-body figure { margin: 0; }
+
+/* Vertical rhythm between photo rows.
+   `.article-body figure { margin: 0 }` above has specificity (0,1,1) and beats
+   `.article-photo { margin: 2.5rem 0 }` at (0,1,0) — so every photo block
+   rendered flush against the next one and the rows ran together.
+   Re-assert the top/bottom margin for article photo blocks only.
+   Longhand rather than the `margin` shorthand, so `.article-photo-full` and
+   `.article-photo-single` keep their own left/right margins. */
+.article-body figure.article-photo {
+  margin-top: 2.5rem;
+  margin-bottom: 2.5rem;
+}
 .article-body figure img {
   width: 100%;
   height: auto;
