@@ -3,11 +3,11 @@
 > Professional wedding photographer based in Vancouver, serving Victoria and all of Vancouver Island, BC. 16 years of experience capturing authentic love stories with a cinematic, romantic, timeless style.
 
 ## Core Services
-- [Home](https://jamesxvision.com/): Wedding photography homepage
-- [Portfolio](https://jamesxvision.com/portfolio.html): Browse wedding photo galleries
-- [Packages](https://jamesxvision.com/packages.html): Half Day ($1,800) and Full Day ($2,800) packages, all taxes included
-- [About](https://jamesxvision.com/about.html): Meet James - background, gear (Nikon Z9 & Zf), 300+ weddings
-- [Contact](https://jamesxvision.com/contact.html): Get in touch to book your wedding
+- [Home](https://www.jamesxvision.com/): Wedding photography homepage
+- [Portfolio](https://www.jamesxvision.com/portfolio.html): Browse wedding photo galleries
+- [Packages](https://www.jamesxvision.com/packages.html): Half Day ($1,800) and Full Day ($2,800) packages, all taxes included
+- [About](https://www.jamesxvision.com/about.html): Meet James - background, gear (Nikon Z9 & Zf), 300+ weddings
+- [Contact](https://www.jamesxvision.com/contact.html): Get in touch to book your wedding
 
 ## About the Photographer
 - Based in Vancouver, BC
@@ -39,4 +39,4 @@
 - Phone: +1-778-990-5608
 - Instagram: @jamesx.wedding
 - Instagram: @jamesx.landscape
-- Website: jamesxvision.com
+- Website: www.jamesxvision.com

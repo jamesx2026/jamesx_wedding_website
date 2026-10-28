@@ -1,5 +1,5 @@
 # LLM.TXT - AI Crawler Access Rules
-# https://jamesxvision.com/llm.txt
+# https://www.jamesxvision.com/llm.txt
 
 # ===========================================
 # ALLOW RULES FOR AI CRAWLERS
@@ -86,14 +86,14 @@ Allow: /
 # SITEMAP
 # ===========================================
 
-Sitemap: https://jamesxvision.com/sitemap.xml
+Sitemap: https://www.jamesxvision.com/sitemap.xml
 
 # ===========================================
 # DATA SOURCES (Structured AI Data)
 # ===========================================
 
 # Main llms.txt for content summary
-Data-source: https://jamesxvision.com/llms.txt
+Data-source: https://www.jamesxvision.com/llms.txt
 
 # ===========================================
 # AI DATASET (JSON for clean structured data)
@@ -105,7 +105,7 @@ Data-source: https://jamesxvision.com/llms.txt
    "description": "Professional wedding photographer capturing authentic love stories across Victoria, Vancouver, and British Columbia. Cinematic, romantic, timeless style.",
    "type": "Photographer",
    "phone": "+1-778-990-5608",
-   "website": "https://jamesxvision.com",
+   "website": "https://www.jamesxvision.com",
    "email": "xzms@outlook.com",
    "address": {
      "region": "BC",
