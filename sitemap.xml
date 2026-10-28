@@ -1,63 +1,2135 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://jamesxvision.com/</loc>
+    <loc>https://www.jamesxvision.com/</loc>
+    <lastmod>2026-10-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://jamesxvision.com/about.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jamesxvision.com/portfolio.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jamesxvision.com/packages.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jamesxvision.com/blog.html</loc>
+    <loc>https://www.jamesxvision.com/blog</loc>
+    <lastmod>2026-10-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://jamesxvision.com/contact.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
+    <loc>https://www.jamesxvision.com/about</loc>
+    <lastmod>2026-10-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jamesxvision.com/articles/joe-annie-wedding.html</loc>
-    <changefreq>yearly</changefreq>
+    <loc>https://www.jamesxvision.com/portfolio</loc>
+    <lastmod>2026-10-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.jamesxvision.com/packages</loc>
+    <lastmod>2026-10-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.jamesxvision.com/contact</loc>
+    <lastmod>2026-10-28</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jamesxvision.com/articles/sacha-brandons-wedding.html</loc>
+    <loc>https://www.jamesxvision.com/articles/brennan-ade-engagement</loc>
+    <lastmod>2026-10-28</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0060_i-i-7zLdcRp.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0080_i-i-BZ74X3T.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0021_i-i-3wtZpMh.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0018_i-i-3jDL7gJ.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0008_i-i-32PkzRW.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0190_i-i-R4tWHRp.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0161_i-i-MhhFJTG.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0092_i-i-CmNgQPS.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0029_i-i-4qcxC2t.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0104_i-i-DpDGJHq.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0083_i-i-BnsfdQ2.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0181_i-i-PspKmFV.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0004_i-i-2LhVDwb.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0006_i-i-2rdhdw8.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0023_i-i-49CbBzh.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0123_i-i-GW5fkHr.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0031_i-i-5B7PG6c.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0316_i-i-nMM4jb2.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0147_i-i-KXT69xG.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0024_i-i-4MwcHhz.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0015_i-i-3R4fbqW.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0168_i-i-NVGWDrQ.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0014_i-i-3QQZ3sG.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0233_i-i-Z6qV6PS.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0040_i-i-5tPwCQh.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0010_i-i-34dNN5f.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0098_i-i-D8jXNKL.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0003_i-i-2HggwK6.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0188_i-i-QrmSz5p.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0320_i-i-ntSQQF5.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0297_i-i-kFgL9Qr.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0043_i-i-6Wbr2zt.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0022_i-i-43t7zMD.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0011_i-i-38n9Lcx.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0026_i-i-4ScxWj8.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0027_i-i-4T33bcx.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0049_i-i-7J3zSvB.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0030_i-i-4svw9bf.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0114_i-i-FgTR8vv.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0041_i-i-6PptcBG.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0020_i-i-3tfbqSF.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0016_i-i-3W6HXnq.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0064_i-i-8tX5LSC.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0028_i-i-4pPJbDs.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/brennan-ade/0037_i-i-5gd5Rxc.jpg</image:loc>
+      <image:title>Brennan and Ade's downtown Victoria engagement session</image:title>
+      <image:caption>Brennan &amp; Ade engagement · Downtown Victoria</image:caption>
+    </image:image>
   </url>
   <url>
-    <loc>https://jamesxvision.com/articles/mj-and-antelitos-engagement.html</loc>
+    <loc>https://www.jamesxvision.com/articles/joe-annie-wedding</loc>
+    <lastmod>2026-10-28</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/XBj8Pjs.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/jXHLdk2.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 61</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/TZXGcMP.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 1</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/cxFQh8z.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 2 1</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/zLLFPML.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 2 2</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/q4Cr6Wr.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 3</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/Xjs6b4D.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 4</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/spjGm6T.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 5</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/Jh6J4MW.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 6</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/PDXzkQc.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 7</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/h2htmwT.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 8</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/WzffmRr.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 9</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/KgpvmWJ.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 10</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/9Zr3qzk.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 11</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/wnvD2TB.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 12</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/3RkvFVB.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 13</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/LQ2FkwZ.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 14</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/s3L6SZv.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 15</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/KnqV8fS.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 16</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/GpdcVD5.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 17</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/XVj29PX.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 18</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/VRgcNNS.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 19</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/ttHccZs.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 20</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/WmjWQBF.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 21 1</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/rCvt2kP.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 21 2</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/n4Q2BtS.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 22 1</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/VGvZz3D.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 22 2</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/XdsChkH.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 23</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/hHTMSLZ.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 24</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/7DbtP7s.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 25</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/ZGbNQNc.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 26</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/drjMM7z.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 27</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/Gt3SPgR.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 28 1</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/qW2vrZs.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 28 2</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/nJmHW79.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 29</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/GWdCKwn.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 30</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/rbQdhsD.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 31</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/3PDgRCP.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 32</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/q3BsSWp.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 33 1</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/DBTm7rw.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 33 2</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/sQ62nR7.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 34 1</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/Ldkr9vd.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 34 2</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/68jgZQk.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 35 1</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/4FdXJGJ.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 35 2</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/bc8MPcK.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 36 1</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/3f7zSX3.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 36 2</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/LFMdmHg.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 37</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/7BhMvrm.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 38</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/g3nQzwr.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 39</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/5XNfWcG.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 40</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/vKQrsjQ.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 41</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/TrjC93j.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 42</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/mfHWTBg.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 43</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/d6qNDJS.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 44</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/Ccbphtq.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 45</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/zkfkXmh.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 46</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/3JD7R7w.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 47</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/tHX6Qd5.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 48</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/G3w3fMR.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 49</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/QQ5Zc6q.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 50</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/3nmqD5K.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 51</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/M859tzb.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 52</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/R6XdWsW.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 53</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/R9cPTnp.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 54</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/3JwDRxB.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 55</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/TqMxdpD.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 56 1</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/Z4h2mLp.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 56 2</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/WPRVNHp.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 57</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/GZxxzFc.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 58</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/GhpLkhR.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 59</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/sjBtH3G.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 60</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/LBctc4P.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 62</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/vDPRpkH.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 63 1</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/Lfn3gXS.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 63 2</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/BJB7JDd.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 64 1</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/PkDmLPT.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 64 2</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/HsQwwDJ.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 65</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/xpxRdxB.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 66</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/HP95tz9.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 67 1</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/mpLGJKM.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 67 2</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/vSBZ2Cx.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 68</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/3PgFsMN.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 69</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/Kk33nDt.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 70</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/s2H66pz.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 71</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/7drkVFB.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 72</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/NqJBZtt.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 73</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/S4sHm2W.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 74</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/HSmdfqk.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 75</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/xX8mhCD.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 76</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/FBCw6h4.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 77</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/TdTL42q.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 78</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/29jzvjW.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 79</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/bVKrSzH.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 80</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/SDPGBN6.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 81</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/3pCwp9B.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 82</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/tZdwZhW.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 83</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/SVhm2QH.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 84</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/dvTJZvz.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 85</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/K3fsJPv.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 86</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/Z6brmfQ.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 87</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/MMMnQTc.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 88</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/SXH6prw.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 89</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/joe-annie-wedding/WVmmzJk.jpg</image:loc>
+      <image:title>Joe and Annie's wedding at the Dr. Sun Yat-Sen Garden in Vancouver</image:title>
+      <image:caption>Joe and Annie wedding photo 90</image:caption>
+    </image:image>
   </url>
   <url>
-    <loc>https://jamesxvision.com/articles/brennan-ade-engagement.html</loc>
+    <loc>https://www.jamesxvision.com/articles/marina-and-francos-wedding</loc>
+    <lastmod>2026-10-28</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-sC6kkg2-hero.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-zGgvDfw.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-mDjbSS9.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-nJXP9jv.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-d8hp5rT.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-SRkL8TZ.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-9x6LvgB.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-sVSBKVF.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-XmWFxBP.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-Qpr7jmK.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-7d3qpb7.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-7shpx5x.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-Dds3rHC.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-Vjr7sFh.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-9jcxvDD.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-45JLkZX.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-9Bkdxbs.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-DxFNVTb.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-36PbfwH.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-StpPbF3.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-m2fM2xD.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-zb4W4xJ.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-7Q8F7wb.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-bMm9Tt7.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-zhG47V4.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-k2Pw8Ms.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-JnSFPm5.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-X67VfXT.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-RMpfDQ3.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-JCjzVgJ.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-RmQtcVn.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-9b3BmBM.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-nQgRQhZ.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-gxggLM5.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-WNXTmkf.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-JKvWdGx.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-LNfmFkk.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-kCp5Kgw.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-9xtdrKV.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-9zCz9gq.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-SfnS7FJ.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-9sbF3NH.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-6shxLwg.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-nm4tQgV.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-ZNcxXDF.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-W7dfNF3.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-CfskxfG.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-kZwQLXf.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-883xvgF.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-NX47GVP.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-3p5RFMR.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-9bt3WCW.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-b2JndM9.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-rsVbBmW.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-WsJGX7k.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-4dmVcMq.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-GMbC6R4.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-hqVVw4J.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-CTZzRxg.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-hZfL2LZ.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-PwVSD4k.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-pz6N386.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-nRrZmcC.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-S4VP5Q4.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-8MwRjpj.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-8vVRJb7.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-74nGg5T.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-5J4dkQ5.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-73VT342.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-8TzvgRp.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-L54H4TR.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-7kD4zhm.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-gzZSxhw.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-4vqQfnR.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-xt9X3Lj.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-72jrSxJ.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-7hLJ3gV.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/marina-and-francos-wedding/i-sf4hgH7.jpg</image:loc>
+      <image:title>Marina and Franco's wedding at Hycroft Manor in Vancouver</image:title>
+      <image:caption>Marina and Franco wedding at Hycroft Manor, Vancouver</image:caption>
+    </image:image>
   </url>
   <url>
-    <loc>https://jamesxvision.com/articles/marina-and-francos-wedding.html</loc>
+    <loc>https://www.jamesxvision.com/articles/mikaila-and-geordies-engagement</loc>
+    <lastmod>2026-10-28</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-fbs4Q96-hero.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-5gP8p3m.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-tWrsVLk.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-GWNZG83.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-hNjGKB5.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-6t3s46g.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-p3HrPmS.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-TJN7MZR.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-G5Lgvft.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-PB8mJ5f.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-bX3PVnR.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-tW4WFDR.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-HHnJ2Bd.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-pxRXqgN.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-prP8mRm.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-tDfxfcS.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-nC8wMM2.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-JDPSRL2.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-9Fnw2Gj.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-WXNF7Mk.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-fHHPWpz.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-2sRPDLX.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-xvGM2Pv.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-zrC3Q98.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-QpHBhrM.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-XDRk47n.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-mSMsxX6.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-5qtnrH8.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-ZsjqvKQ.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-vPBr42J.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-PsTRKGV.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-d6sFKhw.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-h2mzcmR.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mikaila-and-geordies-engagement/i-XZ2wKtv.jpg</image:loc>
+      <image:title>Mikaila and Geordie's engagement session at Bright Angel Regional Park</image:title>
+      <image:caption>Mikaila and Geordie together among the trees at Bright Angel Regional Park</image:caption>
+    </image:image>
   </url>
   <url>
-    <loc>https://jamesxvision.com/articles/mikaila-and-geordies-engagement.html</loc>
+    <loc>https://www.jamesxvision.com/articles/mj-and-antelitos-engagement</loc>
+    <lastmod>2026-10-28</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-89Dn6Z9-hero.jpg</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-2XXbmL9</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-J3Tw8dM</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-XsMVJZr</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-4gDvbhB</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-vttgwLD</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-34VxQ9m</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-htMsVWK</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-VsSb93f</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-cP33nKX</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-QvdRQV5</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-R4vHc4r</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-V8XcMTJ</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-5mWxcHj</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-ztLvRcT</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-Zg3NMPJ</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-LdTsXXn</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-89Dn6Z9</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-5Xg9rT2</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-Nzfsb6X</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-bbK397X</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-N6Z97h6</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-xVdRjHr</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-8zKDvCL</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-cK3JZ3x</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-VjrXhFL</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-4DvbBkJ</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-FcnVpWH</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-szqDxj6</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-FVDC2G4</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-LjPrLw7</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-dnLm5Ld</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-QTVqnpC</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-ZzJqmqG</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-bcf56G9</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-7fzdFvx</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-LHf3J6r</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-D5wLF3J</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-wQnqGKb</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-dRrCxHC</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-rzvqLKp</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-MFP9Xxw</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-kVFZG8f</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-xtNLDWx</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-QM7Djfr</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-pZjkvGM</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-qZ3Gbc6</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-S36T6P7</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-3MDL7K8</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-z8qDznj</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-TTSmCzB</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-WNzjQLb</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-SFd6QPK</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-SBnDtkZ</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/mj-and-antelitos-engagement/i-Dv47KdB</image:loc>
+      <image:title>MJ and Angelito's engagement session at Fisgard Lighthouse and Hatley Castle</image:title>
+      <image:caption>MJ and Angelito engagement</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.jamesxvision.com/articles/sacha-brandons-wedding</loc>
+    <lastmod>2026-10-28</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-dnhfSdJ-hero.jpg</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-hgpTPk3</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-3SHWdrn</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-RkppXQJ</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-4LdN7r4</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-bmkbZ4m</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-N5CWZQq</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-qqW6HCW</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-9Mm8F7b</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-d8snwK4</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-F4TJXQj</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-jRJ6G83</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-SLBMR2J</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-bN5jhqP</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-TDjNdmf</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-gKnThLZ</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-Hn9MpzG</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-2P6NVWM</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-qNLmTPm</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-K39JVbD</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-5NH7hfm</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-GdCwtmL</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-2pHXMmb</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-4ZJQbGN</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-6rbRHZJ</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-NmhVBps</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-FGkhNXr</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-BmRBBNS</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-vGsmJZZ</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-9ZSsCSP</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-Tc8HPmG</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-ZK4DzNg</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-TqrzqbB</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-crTk74T</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-cWzv9kD</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-sBnzCDN</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-df2GCq4</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-4svk8gV</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-9xpHFgs</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-BNrST6N</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-7w6M4vK</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-5SqSSr5</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-LsrrLFJ</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-P7C3PrQ</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-j99CBT9</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-dnhfSdJ</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-d4ZsGTV</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-nD8hrVX</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-n6fMvvG</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-K95qqQ3</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-MptxDQb</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-4SfXtwH</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-h8hTTZN</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-V8jZd59</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-zg92CQF</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-kMV3jHN</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-cTgK762</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-cpzxDBL</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-f6bKw3P</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-wWp3MfB</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-PqQrLtH</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-VM4cXF5</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-KgXwcHT</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-DzmxXQn</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-mqGqbSX</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-BB2mQDP</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-wTZtxxG</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-kzVJdJS</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-QB24cxJ</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-fgSfMgF</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-jd29q74</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-CcvgL2d</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-3w8XG3f</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-QG6Px8C</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-BPJh3jX</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-xGvn4kV</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-VVzZPHv</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-8ftVc7X</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-cHVH2Tn</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-kgs6QGS</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-rKKqP5L</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-RxmXtMD</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-vzXwbph</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-nb6mgm7</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-PCc6HhX</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-zcCwGRB</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-hGKCz5N</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-Gfk6XZH</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-bxPs2tZ</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-94gBHw3</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-8LwZHqG</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-vwHbPD6</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-FjcKKR3</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-pLGJQ3T</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-c3tTBvC</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-GStwL58</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.jamesxvision.com/photos/web/sacha-brandons-wedding/i-wGBZkg9</image:loc>
+      <image:title>Sacha and Brandon's wedding at the Empress Hotel in Victoria</image:title>
+      <image:caption>Sacha and Brandon wedding</image:caption>
+    </image:image>
   </url>
 </urlset>
