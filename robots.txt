@@ -67,4 +67,4 @@ User-agent: YandexBot
 Allow: /
 
 # Sitemap
-Sitemap: https://jamesxvision.com/sitemap.xml
+Sitemap: https://www.jamesxvision.com/sitemap.xml
