@@ -122,6 +122,6 @@ Data-source: https://www.jamesxvision.com/llms.txt
      "instagramWedding": "@jamesx.wedding"
    },
    "founded": "2024",
-   "lastUpdated": "2026-03-25"
+   "lastUpdated": "2026-10-28"
  }
 ]
