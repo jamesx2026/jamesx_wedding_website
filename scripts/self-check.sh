@@ -60,6 +60,8 @@ HTTP=$(curl -sIL "https://marina-franco-culling.pages.dev/?v=$(date +%s)" 2>&1 |
 echo "  marina-franco-culling: $HTTP"
 HTTP=$(curl -sIL "https://james-juliana-culling.pages.dev/?v=$(date +%s)" 2>&1 | grep -iE "HTTP/" | tail -1)
 echo "  james-juliana-culling: $HTTP"
+HTTP=$(curl -sIL "https://ozzy-jessica-culling.pages.dev/?v=$(date +%s)" 2>&1 | grep -iE "HTTP/" | tail -1)
+echo "  ozzy-jessica-culling: $HTTP"
 echo ""
 
 # 7. Memory check
