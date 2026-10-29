@@ -4,10 +4,10 @@
 
 ## Core Services
 - [Home](https://www.jamesxvision.com/): Wedding photography homepage
-- [Portfolio](https://www.jamesxvision.com/portfolio.html): Browse wedding photo galleries
-- [Packages](https://www.jamesxvision.com/packages.html): Half Day ($1,800) and Full Day ($2,800) packages, all taxes included
-- [About](https://www.jamesxvision.com/about.html): Meet James - background, gear (Nikon Z9 & Zf), 300+ weddings
-- [Contact](https://www.jamesxvision.com/contact.html): Get in touch to book your wedding
+- [Portfolio](https://www.jamesxvision.com/portfolio): Browse wedding photo galleries
+- [Packages](https://www.jamesxvision.com/packages): Half Day ($1,800) and Full Day ($2,800) packages, all taxes included
+- [About](https://www.jamesxvision.com/about): Meet James - background, gear (Nikon Z9 & Zf), 300+ weddings
+- [Contact](https://www.jamesxvision.com/contact): Get in touch to book your wedding
 
 ## About the Photographer
 - Based in Vancouver, BC
