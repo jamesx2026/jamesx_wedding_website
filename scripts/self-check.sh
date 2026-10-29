@@ -31,6 +31,8 @@ HTTP=$(curl -sIL "https://jamesx-wedding-website.pages.dev/articles/mj-and-antel
 echo "  mj+antelito: $HTTP"
 HTTP=$(curl -sIL "https://jamesx-wedding-website.pages.dev/articles/marina-and-francos-wedding.html?v=$(date +%s)" 2>&1 | grep -iE "HTTP/" | tail -1)
 echo "  marina+franco: $HTTP"
+HTTP=$(curl -sIL "https://jamesx-wedding-website.pages.dev/articles/james-and-julianas-pre-wedding.html?v=$(date +%s)" 2>&1 | grep -iE "HTTP/" | tail -1)
+echo "  james+juliana: $HTTP"
 echo ""
 
 # 5. Check for recent download/processing state
@@ -56,6 +58,8 @@ HTTP=$(curl -sIL "https://mj-and-antelito-culling.pages.dev/?v=$(date +%s)" 2>&1
 echo "  mj-and-antelito-culling: $HTTP"
 HTTP=$(curl -sIL "https://marina-franco-culling.pages.dev/?v=$(date +%s)" 2>&1 | grep -iE "HTTP/" | tail -1)
 echo "  marina-franco-culling: $HTTP"
+HTTP=$(curl -sIL "https://james-juliana-culling.pages.dev/?v=$(date +%s)" 2>&1 | grep -iE "HTTP/" | tail -1)
+echo "  james-juliana-culling: $HTTP"
 echo ""
 
 # 7. Memory check
