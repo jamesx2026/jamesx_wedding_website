@@ -23,6 +23,7 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 // Keys must match the <option value="..."> values in contact.html.
 const HOW_HEARD_LABELS = {
   'instagram': 'Instagram',
+  'facebook': 'Facebook',
   'google': 'Google Search',
   'referral': 'Friend / Referral',
   'wedding-show': 'Wedding Show / Expo',
