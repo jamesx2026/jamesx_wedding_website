@@ -11,7 +11,13 @@ Allow: /
 User-agent: ChatGPT-User
 Allow: /
 
+User-agent: OAI-SearchBot
+Allow: /
+
 User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
 Allow: /
 
 User-agent: Claude-Web
@@ -65,6 +71,10 @@ Allow: /
 
 User-agent: YandexBot
 Allow: /
+
+# LLM / AI site guidance
+# Plain-text summary of services, pricing and FAQ for AI crawlers.
+Llms-Txt: https://www.jamesxvision.com/llms.txt
 
 # Sitemap
 Sitemap: https://www.jamesxvision.com/sitemap.xml

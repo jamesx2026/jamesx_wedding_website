@@ -24,12 +24,59 @@
   <meta name="geo.placename" content="Victoria">
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@type": "Photographer",
-    "name": "James X Wedding Photography",
-    "url": "https://www.jamesxvision.com/packages.html",
-    "areaServed": ["British Columbia", "Vancouver", "Victoria"]
-  }
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Photographer",
+      "name": "James X Wedding Photography",
+      "url": "https://www.jamesxvision.com/packages.html",
+      "areaServed": [
+        "British Columbia",
+        "Vancouver",
+        "Victoria"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.jamesxvision.com/packages#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What's included in the Half Day package?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Half Day package at $1,800 includes coverage of your ceremony and portraits, ideal for intimate weddings or elopements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's included in the Full Day package?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Full Day package at $2,800 includes complete coverage from preparations through reception, ensuring every moment is captured."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer custom packages?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes! Custom packages are available. Contact James to discuss your specific needs and we'll create a tailored photography package."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many photos will I receive?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Deliverables vary by package. You'll receive a mix of candid moments, posed portraits, and detail shots edited for color and exposure."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
   <link rel="stylesheet" href="styles.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -45,6 +92,8 @@
     gtag('js', new Date());
     gtag('config', 'G-Y6Q2G5P4HB');
   </script>
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text site summary for AI assistants">
+  <link rel="alternate" type="text/plain" href="/llms-full.txt" title="Full site text for AI assistants">
 </head>
 <body>
 

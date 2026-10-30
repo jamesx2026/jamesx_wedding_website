@@ -32,62 +32,163 @@
   <link rel="sitemap" type="application/xml" href="sitemap.xml">
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": ["ProfessionalService", "LocalBusiness"],
-        "@id": "https://www.jamesxvision.com/#business",
-        "name": "James X Wedding Photography",
-        "alternateName": "James Xiang Wedding Photography",
-        "url": "https://www.jamesxvision.com",
-        "telephone": "+1-778-990-5608",
-        "priceRange": "$$",
-        "address": {
-          "@type": "PostalAddress",
-          "addressRegion": "BC",
-          "addressLocality": "Vancouver",
-          "addressCountry": "CA"
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "ProfessionalService",
+        "LocalBusiness"
+      ],
+      "@id": "https://www.jamesxvision.com/#business",
+      "name": "James X Wedding Photography",
+      "alternateName": "James Xiang Wedding Photography",
+      "url": "https://www.jamesxvision.com",
+      "telephone": "+1-778-990-5608",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "BC",
+        "addressLocality": "Vancouver",
+        "addressCountry": "CA"
+      },
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "British Columbia"
         },
-        "areaServed": [
-          {"@type": "AdministrativeArea", "name": "British Columbia"},
-          {"@type": "City", "name": "Vancouver"},
-          {"@type": "City", "name": "Victoria"},
-          {"@type": "Place", "name": "Vancouver Island"}
-        ],
-        "sameAs": [
-          "https://instagram.com/JamesX2016",
-          "https://instagram.com/jamesx.wedding"
-        ],
-        "description": "Professional wedding photographer based in Vancouver, serving Victoria and all of Vancouver Island. 16 years experience. Cinematic, romantic, timeless.",
-        "founder": {"@id": "https://www.jamesxvision.com/#james"},
-        "knowsAbout": ["Wedding photography", "Engagement photography", "Elopement photography", "Portrait photography"],
-        "image": "https://www.jamesxvision.com/photos/hero-optimized/DSC_3321-Edit.jpg"
+        {
+          "@type": "City",
+          "name": "Vancouver"
+        },
+        {
+          "@type": "City",
+          "name": "Victoria"
+        },
+        {
+          "@type": "Place",
+          "name": "Vancouver Island"
+        }
+      ],
+      "sameAs": [
+        "https://instagram.com/JamesX2016",
+        "https://instagram.com/jamesx.wedding"
+      ],
+      "description": "Professional wedding photographer based in Vancouver, serving Victoria and all of Vancouver Island. 16 years experience. Cinematic, romantic, timeless.",
+      "founder": {
+        "@id": "https://www.jamesxvision.com/#james"
       },
-      {
+      "knowsAbout": [
+        "Wedding photography",
+        "Engagement photography",
+        "Elopement photography",
+        "Portrait photography"
+      ],
+      "image": "https://www.jamesxvision.com/photos/hero-optimized/DSC_3321-Edit.jpg"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.jamesxvision.com/#james",
+      "name": "James Xiang",
+      "jobTitle": "Wedding Photographer",
+      "worksFor": {
+        "@id": "https://www.jamesxvision.com/#business"
+      },
+      "url": "https://www.jamesxvision.com",
+      "sameAs": [
+        "https://instagram.com/JamesX2016",
+        "https://instagram.com/jamesx.wedding"
+      ]
+    },
+    {
+      "@type": "Service",
+      "serviceType": "Wedding Photography",
+      "provider": {
+        "@id": "https://www.jamesxvision.com/#business"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Vancouver"
+        },
+        {
+          "@type": "City",
+          "name": "Victoria"
+        },
+        {
+          "@type": "Place",
+          "name": "Vancouver Island"
+        }
+      ],
+      "description": "Wedding photography packages including full-day coverage, engagement sessions, and elopement photography across British Columbia."
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.jamesxvision.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who is James X?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "James X is a professional wedding photographer based in Vancouver, serving Victoria and all of Vancouver Island. Formerly a landscape photographer, he now captures authentic love stories with a cinematic, romantic style."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What areas do you serve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "James X Wedding Photography serves Victoria, Vancouver, and all of British Columbia. Destination weddings across BC are welcome."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does wedding photography cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Packages range from $1,800 for a Half Day to $2,800 for Full Day coverage. Custom packages available upon request."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is your photography style?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "James specializes in cinematic, romantic, and timeless wedding photography. His approach focuses on capturing authentic emotions and candid moments."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I book?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Contact James through the contact form or call directly at 778-990-5608. All enquiries receive a prompt response."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Review",
+      "@id": "https://www.jamesxvision.com/#testimonial",
+      "selfServing": true,
+      "reviewBody": "James has this incredible ability to disappear into the background while somehow capturing everything that matters. Our photos feel like us — real, warm, and absolutely stunning.",
+      "author": {
         "@type": "Person",
-        "@id": "https://www.jamesxvision.com/#james",
-        "name": "James Xiang",
-        "jobTitle": "Wedding Photographer",
-        "worksFor": {"@id": "https://www.jamesxvision.com/#business"},
-        "url": "https://www.jamesxvision.com",
-        "sameAs": [
-          "https://instagram.com/JamesX2016",
-          "https://instagram.com/jamesx.wedding"
-        ]
+        "name": "Sarah & Michael",
+        "address": {
+          "@type": "Place",
+          "name": "Victoria, BC"
+        }
       },
-      {
-        "@type": "Service",
-        "serviceType": "Wedding Photography",
-        "provider": {"@id": "https://www.jamesxvision.com/#business"},
-        "areaServed": [
-          {"@type": "City", "name": "Vancouver"},
-          {"@type": "City", "name": "Victoria"},
-          {"@type": "Place", "name": "Vancouver Island"}
-        ],
-        "description": "Wedding photography packages including full-day coverage, engagement sessions, and elopement photography across British Columbia."
+      "itemReviewed": {
+        "@id": "https://www.jamesxvision.com/#business"
+      },
+      "publisher": {
+        "@id": "https://www.jamesxvision.com/#business"
       }
-    ]
-  }
+    }
+  ]
+}
   </script>
   <link rel="stylesheet" href="styles.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -102,6 +203,8 @@
     gtag('js', new Date());
     gtag('config', 'G-Y6Q2G5P4HB');
   </script>
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text site summary for AI assistants">
+  <link rel="alternate" type="text/plain" href="/llms-full.txt" title="Full site text for AI assistants">
 </head>
 <body>
 
