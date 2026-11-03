@@ -442,6 +442,129 @@ with sync_playwright() as p:
     check('T10 no JS errors with the Pixel configured', len(errs10) == 0, repr(errs10))
     ctx.close()
 
+    # ===== T11: a Lead fires ONLY on a confirmed successful enquiry =====
+    # A plain visit to the contact page is NOT an enquiry. The Lead call used
+    # to sit outside the ?sent=1 branch, so every visit to /contact fired a
+    # Lead and would have inflated the Lead count in Meta. These checks pin
+    # down exactly when a Lead may and may not fire.
+    def make_ctx_t11(contact_status=200):
+        c = browser.new_context()
+        c.add_init_script(INIT)
+        c.add_init_script("window.JX_META_PIXEL_ID = '" + FAKE_PIXEL + "';")
+        lg = []
+        c.expose_binding('__jxTrackLog',
+                         lambda source, name, params: lg.append((name, params)))
+        fbl = []
+        def router(route, request):
+            u = request.url
+            if is_fb(u):
+                fbl.append(u)
+                route.abort()
+                return
+            if is_external(u):
+                route.abort()
+                return
+            if '/api/contact' in u:
+                route.fulfill(status=contact_status, content_type='application/json',
+                              body=json.dumps({'ok': contact_status == 200}))
+                return
+            route.continue_()
+        c.route('**/*', router)
+        return c, lg, fbl
+
+    def seed_granted(page):
+        """Store consent for the fake Pixel, like a returning visitor."""
+        page.evaluate(
+            "localStorage.setItem('jx_meta_consent', 'granted|' + Date.now() + '|' + " +
+            json.dumps(FAKE_PIXEL) + ")")
+
+    # T11a: a plain visit to the contact page is not an enquiry.
+    ctx11, log11, fb11 = make_ctx_t11(200)
+    page = ctx11.new_page()
+    page.goto(BASE + '/index.html', wait_until='load')
+    page.wait_for_timeout(400)
+    seed_granted(page)
+    page.goto(BASE + '/contact.html', wait_until='load')
+    page.wait_for_timeout(1500)
+    check('T11 a plain visit to /contact fires NO Lead',
+          len([e for e in log11 if e[0] == 'Lead']) == 0,
+          repr([e[0] for e in log11]))
+    ctx11.close()
+
+    # T11b: the no-JS server redirect back to ?sent=1 IS a successful enquiry.
+    ctx11, log11, fb11 = make_ctx_t11(200)
+    page = ctx11.new_page()
+    page.goto(BASE + '/index.html', wait_until='load')
+    page.wait_for_timeout(400)
+    seed_granted(page)
+    page.goto(BASE + '/contact.html?sent=1', wait_until='load')
+    page.wait_for_timeout(1500)
+    leads11 = [e for e in log11 if e[0] == 'Lead']
+    check('T11 the ?sent=1 server-redirect path fires exactly ONE Lead',
+          len(leads11) == 1, repr([e[0] for e in log11]))
+    check('T11 the ?sent=1 path shows the confirmation message',
+          page.locator('#formSuccess').is_visible())
+    ctx11.close()
+
+    # T11c: a FAILED send must never fire a Lead, and must not claim success.
+    ctx11, log11, fb11 = make_ctx_t11(500)
+    page = ctx11.new_page()
+    page.goto(BASE + '/index.html', wait_until='load')
+    page.wait_for_timeout(400)
+    seed_granted(page)
+    page.goto(BASE + '/contact.html', wait_until='load')
+    page.wait_for_timeout(1200)
+    page.fill('#name', 'Test Visitor')
+    page.fill('#email', 'test@example.com')
+    page.fill('#message', 'Testing the enquiry event.')
+    page.click('#submitBtn')
+    page.wait_for_timeout(1800)
+    check('T11 a FAILED send fires NO Lead',
+          len([e for e in log11 if e[0] == 'Lead']) == 0,
+          repr([e[0] for e in log11]))
+    check('T11 a FAILED send does NOT show the confirmation message',
+          not page.locator('#formSuccess').is_visible())
+    ctx11.close()
+
+    # T11d: a successful send with NO consent fires no Lead - the Lead is
+    # consent-gated exactly like PageView.
+    ctx11, log11, fb11 = make_ctx_t11(200)
+    page = ctx11.new_page()
+    page.goto(BASE + '/contact.html', wait_until='load')
+    page.wait_for_timeout(1200)
+    page.fill('#name', 'Test Visitor')
+    page.fill('#email', 'test@example.com')
+    page.fill('#message', 'Testing the enquiry event.')
+    page.click('#submitBtn')
+    page.wait_for_timeout(1800)
+    check('T11 a successful send with NO consent fires NO Lead',
+          len([e for e in log11 if e[0] == 'Lead']) == 0,
+          repr([e[0] for e in log11]))
+    check('T11 the enquiry still succeeded for the visitor',
+          page.locator('#formSuccess').is_visible())
+    check('T11 ZERO Meta requests when consent was never given', len(fb11) == 0, repr(fb11))
+    ctx11.close()
+
+    # T11e: consent explicitly declined must also block the Lead.
+    ctx11, log11, fb11 = make_ctx_t11(200)
+    page = ctx11.new_page()
+    page.goto(BASE + '/index.html', wait_until='load')
+    page.wait_for_timeout(400)
+    page.click('[data-jx-consent="decline"]')
+    page.wait_for_timeout(600)
+    page.goto(BASE + '/contact.html', wait_until='load')
+    page.wait_for_timeout(1200)
+    page.fill('#name', 'Test Visitor')
+    page.fill('#email', 'test@example.com')
+    page.fill('#message', 'Testing the enquiry event.')
+    page.click('#submitBtn')
+    page.wait_for_timeout(1800)
+    check('T11 a successful send after DECLINING fires NO Lead',
+          len([e for e in log11 if e[0] == 'Lead']) == 0,
+          repr([e[0] for e in log11]))
+    check('T11 ZERO Meta requests after declining', len(fb11) == 0, repr(fb11))
+    ctx11.close()
+
     browser.close()
 
 httpd.shutdown()

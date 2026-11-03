@@ -340,11 +340,30 @@
 
     // No-JS fallback: the Function redirects back here with ?sent=1 or ?error=1
     const params = new URLSearchParams(window.location.search);
-    if (params.has('sent')) formSuccess.style.display = 'block';
-    // The form was submitted without JavaScript and the server redirected back
-    // here after accepting it - same successful enquiry, so fire Lead too.
-    if (window.metaPixel) window.metaPixel.trackLead();
+    const sentParam = params.has('sent');
+    if (sentParam) formSuccess.style.display = 'block';
     if (params.has('error')) formError.style.display = 'block';
+
+    // The form was submitted without JavaScript and the server redirected back
+    // here after accepting it - the same successful enquiry, so fire Lead too.
+    // This MUST stay inside the ?sent=1 branch: a plain visit to this page is
+    // not an enquiry and must never be counted as a Lead.
+    //
+    // meta-pixel.js is deferred, so window.metaPixel does not exist yet while
+    // this script is still parsing the page. Wait for DOMContentLoaded, by
+    // which point the loader has run, read the visitor's consent and loaded
+    // the library if consent was given. If consent was declined or never
+    // given, track() is a no-op and nothing reaches Meta.
+    if (sentParam) {
+      const fireRedirectLead = function () {
+        if (window.metaPixel) window.metaPixel.trackLead();
+      };
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', fireRedirectLead);
+      } else {
+        fireRedirectLead();
+      }
+    }
   }
 </script>
 

@@ -309,6 +309,57 @@ def run_host(browser, host, full):
           tag + " real ID: no Meta cookie set (the library is stubbed)")
     ctx.close()
 
+    # --- E: a Lead fires ONLY on a confirmed successful enquiry ---
+    # A plain visit to the contact page is not an enquiry, so it must not fire
+    # a Lead. The ?sent=1 path IS a completed enquiry (the server accepted the
+    # form and redirected back), so it must fire exactly one.
+    #
+    # The form is never submitted by this test, so no real enquiry email is
+    # ever sent from here.
+    ctx = browser.new_context()
+    meta_log.clear()
+    ctx.route("**/*", router_factory(meta_log))
+    ctx.add_init_script("window.JX_META_PIXEL_ID = %r;" % FAKE)
+    page = ctx.new_page()
+    # land once to establish the origin, then store consent for the fake Pixel
+    page.goto(host + "/contact.html", wait_until="domcontentloaded")
+    page.wait_for_timeout(1500)
+    page.evaluate("localStorage.setItem('jx_meta_consent', 'granted|' + Date.now() + '|' + %r);" % FAKE)
+
+    page.goto(host + "/contact.html", wait_until="domcontentloaded")
+    page.wait_for_timeout(2500)
+    names_e = track_names(events(page))
+    check(names_e.count("Lead") == 0,
+          tag + " a plain visit to the contact page fires no Lead")
+    check(names_e.count("PageView") == 1,
+          tag + " a plain visit to the contact page still fires its PageView")
+
+    page.goto(host + "/contact.html?sent=1", wait_until="domcontentloaded")
+    page.wait_for_timeout(2500)
+    names_e2 = track_names(events(page))
+    check(names_e2.count("Lead") == 1,
+          tag + " the completed-enquiry path fires exactly one Lead")
+    check(page.query_selector("#formSuccess") is not None,
+          tag + " the completed-enquiry path shows the confirmation message")
+    ctx.close()
+
+    # --- F: no Lead before consent, even on a completed enquiry ---
+    ctx = browser.new_context()
+    meta_log.clear()
+    ctx.route("**/*", router_factory(meta_log))
+    ctx.add_init_script("window.JX_META_PIXEL_ID = %r;" % FAKE)
+    page = ctx.new_page()
+    page.goto(host + "/contact.html?sent=1", wait_until="domcontentloaded")
+    page.wait_for_timeout(2500)
+    names_f = track_names(events(page))
+    check(names_f.count("Lead") == 0,
+          tag + " no Lead on the completed-enquiry path without consent")
+    check(len(meta_log) == 0,
+          tag + " no Meta requests on the completed-enquiry path without consent")
+    check(len(meta_cookies(ctx)) == 0,
+          tag + " no Meta cookies on the completed-enquiry path without consent")
+    ctx.close()
+
 
 def main():
     with sync_playwright() as p:
