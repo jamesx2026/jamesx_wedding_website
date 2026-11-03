@@ -16,15 +16,15 @@
  * the data collection, not after.
  *
  * ---------------------------------------------------------------------------
- * JAMES — ONE THING TO DO
+ * PIXEL ID
  * ---------------------------------------------------------------------------
- * Get your Pixel ID and paste it into META_PIXEL_ID below:
+ * The Pixel ID is set below. Its presence does NOT mean tracking is on:
+ * nothing is requested from Meta, and no Meta cookie is set, until a visitor
+ * presses Accept.
  *
- *   business.facebook.com -> Data Sources -> Pixel -> Settings -> Pixel ID
- *
- * It is a 15-16 digit number. Until it is filled in the pixel stays OFF, no
- * banner is shown, and nothing is ever sent to Meta. To test without touching
- * this file, set window.JX_META_PIXEL_ID before this script runs.
+ * To test without touching this file, set window.JX_META_PIXEL_ID before this
+ * script runs. Setting it to the all-zero placeholder turns the Pixel off
+ * again, which is how the test suite exercises the "not configured" path.
  *
  * Events sent (all standard Meta events, no custom parameters):
  *   PageView      - every page, once, after consent
@@ -44,8 +44,8 @@
    * CONFIG
    * ------------------------------------------------------------------ */
 
-  // James: replace '000000000000000' with your Meta Pixel ID.
-  var META_PIXEL_ID = '000000000000000';
+  // Meta Pixel ID for jamesxvision.com (Meta Events Manager).
+  var META_PIXEL_ID = '2397256177770305';
 
   // Test/staging override, e.g. <script>window.JX_META_PIXEL_ID = '...';</script>
   var PIXEL_ID = String(window.JX_META_PIXEL_ID || META_PIXEL_ID).trim();

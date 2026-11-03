@@ -18,10 +18,12 @@ asserts the behaviour the PIPEDA disclosure on /privacy depends on:
   - the contact form fires exactly one Lead, and only after the server
     confirmed the message was sent
   - the banner never covers the footer's "Cookie settings" control
-  - with no Pixel ID set, nothing is requested and no banner is shown
+  - with the Pixel ID unconfigured, nothing is requested and no banner is shown
   - consent is bound to one Pixel ID, so a new ID asks again
   - with the Pixel off, the footer's control explains that there is
     nothing to opt in to and stores no choice
+  - with the Pixel ID configured, the banner offers Accept/Decline and
+    still sends nothing before consent
 
 Exit code 0 means every check passed. A fake 15-digit Pixel ID is used and
 every Meta request is intercepted, so no real event ever leaves the machine.
@@ -29,10 +31,16 @@ every Meta request is intercepted, so no real event ever leaves the machine.
 Needs: pip install playwright && playwright install chromium
 """
 
-import http.server, socketserver, threading, functools, json, pathlib, sys, posixpath, os
+import http.server, socketserver, threading, functools, json, pathlib, sys, posixpath, os, re
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
 FAKE_PIXEL = '123456789012345'
+
+# The Pixel ID the site actually ships. Read from the loader so the test
+# cannot drift away from the file it is testing.
+_loader = (REPO / 'meta-pixel.js').read_text(encoding='utf-8')
+_m = re.search(r"var META_PIXEL_ID = '([0-9]+)';", _loader)
+REAL_PIXEL = _m.group(1) if _m else ''
 
 class Handler(http.server.SimpleHTTPRequestHandler):
     """Mirrors Cloudflare Pages: an extensionless path serves the .html file."""
@@ -311,17 +319,20 @@ with sync_playwright() as p:
     check('T6 footer control reopens the banner', page.locator('#jx-consent').is_visible())
     ctx.close()
 
-    # ===== T7: Pixel ID unset =====
+    # ===== T7: Pixel ID not configured =====
+    # The site now ships a real Pixel ID, so the "not configured" path is
+    # exercised by overriding it with the all-zero placeholder.
     ctx = browser.new_context()
     ctx.add_init_script(INIT)
+    ctx.add_init_script("window.JX_META_PIXEL_ID = '000000000000000';")
     fb7 = []
     ctx.route('**/*', make_router(fb7))
     page = ctx.new_page()
     page.goto(BASE + '/index.html', wait_until='load')
     page.wait_for_timeout(900)
-    check('T7 no banner when Pixel ID is unset', page.locator('#jx-consent').count() == 0)
-    check('T7 ZERO Meta requests when Pixel ID is unset', len(fb7) == 0, repr(fb7))
-    check('T7 fbq never installed when Pixel ID is unset',
+    check('T7 no banner when Pixel ID is not configured', page.locator('#jx-consent').count() == 0)
+    check('T7 ZERO Meta requests when Pixel ID is not configured', len(fb7) == 0, repr(fb7))
+    check('T7 fbq never installed when Pixel ID is not configured',
           page.evaluate("window.__jxFbqSet") is False)
     check('T7 pixel reports disabled',
           page.evaluate("window.metaPixel ? window.metaPixel.enabled : 'no-api'") is False)
@@ -375,6 +386,7 @@ with sync_playwright() as p:
     # ===== T9: the footer control while the Pixel is OFF =====
     ctx = browser.new_context()
     ctx.add_init_script(INIT)
+    ctx.add_init_script("window.JX_META_PIXEL_ID = '000000000000000';")
     fb9 = []
     ctx.route('**/*', make_router(fb9))
     page = ctx.new_page()
@@ -400,6 +412,34 @@ with sync_playwright() as p:
     check('T9 ZERO Meta requests while the Pixel is off', len(fb9) == 0, repr(fb9))
     check('T9 fbq never installed while the Pixel is off',
           page.evaluate("window.__jxFbqSet") is False)
+    ctx.close()
+
+    # ===== T10: the Pixel ID is configured =====
+    # No override: the site uses the ID that is actually shipped.
+    ctx = browser.new_context()
+    ctx.add_init_script(INIT)
+    fb10 = []
+    ctx.route('**/*', make_router(fb10))
+    page = ctx.new_page()
+    errs10 = []
+    page.on('pageerror', lambda e: errs10.append(str(e)))
+    page.goto(BASE + '/index.html', wait_until='load')
+    page.wait_for_timeout(1200)
+    check('T10 pixel reports enabled with the shipped ID',
+          page.evaluate("window.metaPixel ? window.metaPixel.enabled : 'no-api'") is True)
+    check('T10 the shipped Pixel ID is the one in use',
+          page.evaluate("window.metaPixel ? window.metaPixel.pixelId : ''") == REAL_PIXEL,
+          repr(page.evaluate("window.metaPixel ? window.metaPixel.pixelId : ''")))
+    check('T10 consent banner appears with the Pixel configured',
+          page.locator('#jx-consent').is_visible())
+    check('T10 banner offers Accept and Decline',
+          page.locator('[data-jx-consent="accept"]').count() == 1 and
+          page.locator('[data-jx-consent="decline"]').count() == 1)
+    check('T10 ZERO Meta requests before consent with the Pixel configured',
+          len(fb10) == 0, repr(fb10))
+    check('T10 fbq NOT installed before consent with the Pixel configured',
+          page.evaluate("window.__jxFbqSet") is False)
+    check('T10 no JS errors with the Pixel configured', len(errs10) == 0, repr(errs10))
     ctx.close()
 
     browser.close()

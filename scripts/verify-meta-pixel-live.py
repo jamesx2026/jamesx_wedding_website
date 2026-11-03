@@ -9,10 +9,12 @@ DEPLOYED site, not just in the repo.
 This drives the live hosts with headless Chromium and checks the behaviour
 the PIPEDA disclosure on /privacy depends on:
 
-  - with the placeholder Pixel ID: no banner, no request to Meta, no Meta
+  - with the Pixel ID the site ships: the banner appears, and BEFORE consent
+    there are zero requests to Meta, zero Meta cookies, and the library is
+    never loaded
+  - the shipped Pixel ID is the one the live loader initialises
+  - with the Pixel ID NOT configured: no banner, no request to Meta, no Meta
     cookie, and no JavaScript errors
-  - with a Pixel ID set: the banner appears, and BEFORE consent there are
-    zero requests to Meta and zero Meta cookies
   - accepting loads fbevents.js exactly once and fires exactly one PageView
   - a revisit fires exactly one PageView and does not re-request the library
   - declining never installs the library at all
@@ -38,8 +40,19 @@ import sys
 from playwright.sync_api import sync_playwright
 
 import os
+import pathlib
+import re
+
 HOSTS = [h for h in os.environ.get("JX_TEST_HOSTS", "https://www.jamesxvision.com,https://jamesxvision.com").split(",") if h.strip()]
 FAKE = "123456789012345"
+
+# The Pixel ID the repo ships. Read from the loader so this test cannot drift
+# away from the file it is testing, and so the live site is checked against
+# the same ID the repo expects.
+_REPO = pathlib.Path(__file__).resolve().parent.parent
+_m = re.search(r"var META_PIXEL_ID = '([0-9]+)';",
+               (_REPO / "meta-pixel.js").read_text(encoding="utf-8"))
+REAL_PIXEL = _m.group(1) if _m else ""
 
 results = []
 def check(cond, label):
@@ -105,7 +118,8 @@ def run_host(browser, host, full):
     tag = host.split("//")[1]
     meta_log = []
 
-    # --- A: live default state (placeholder Pixel ID) must be fail-closed ---
+    # --- A: the live site ships a real Pixel ID. It must still send NOTHING
+    #        to Meta until the visitor accepts. ---
     ctx = browser.new_context()
     ctx.route("**/*", router_factory(meta_log))
     page = ctx.new_page()
@@ -113,37 +127,60 @@ def run_host(browser, host, full):
     page.on("pageerror", lambda e: errs.append(str(e)))
     page.goto(host, wait_until="domcontentloaded")
     page.wait_for_timeout(2500)
-    check(page.query_selector("#jx-consent") is None,
-          tag + " default: no consent banner while Pixel ID is a placeholder")
-    check(len([m for m in meta_log if "fbevents.js" in m]) == 0,
-          tag + " default: fbevents.js never requested")
-    check(len(meta_log) == 0, tag + " default: zero requests to Meta")
-    check(len(meta_cookies(ctx)) == 0, tag + " default: zero Meta cookies")
     check(page.evaluate("typeof window.metaPixel !== 'undefined'"),
           tag + " default: loader ran (window.metaPixel present)")
-    check(page.evaluate("window.metaPixel && window.metaPixel.enabled === false"),
-          tag + " default: metaPixel.enabled === false")
+    check(page.evaluate("window.metaPixel && window.metaPixel.enabled === true"),
+          tag + " default: metaPixel.enabled === true with the shipped ID")
+    check(page.evaluate("window.metaPixel ? window.metaPixel.pixelId : ''") == REAL_PIXEL,
+          tag + " default: the shipped Pixel ID is the one in use")
+    check(page.query_selector("#jx-consent") is not None,
+          tag + " default: consent banner appears with the Pixel configured")
+    check(page.query_selector('[data-jx-consent="accept"]') is not None and
+          page.query_selector('[data-jx-consent="decline"]') is not None,
+          tag + " default: banner offers Accept and Decline")
+    check(len([m for m in meta_log if "fbevents.js" in m]) == 0,
+          tag + " default: fbevents.js never requested before consent")
+    check(len(meta_log) == 0, tag + " default: zero requests to Meta before consent")
+    check(len(meta_cookies(ctx)) == 0, tag + " default: zero Meta cookies before consent")
+    check(page.evaluate("window.metaPixel.isLoaded() === false"),
+          tag + " default: pixel not loaded before consent")
     check(len(errs) == 0, tag + " default: no JavaScript errors")
+    ctx.close()
+
+    # --- A2: the "not configured" path, exercised with the placeholder ---
+    ctx = browser.new_context()
+    meta_log.clear()
+    ctx.route("**/*", router_factory(meta_log))
+    ctx.add_init_script("window.JX_META_PIXEL_ID = '000000000000000';")
+    page = ctx.new_page()
+    page.goto(host, wait_until="domcontentloaded")
+    page.wait_for_timeout(2000)
+    check(page.query_selector("#jx-consent") is None,
+          tag + " not configured: no consent banner")
+    check(len(meta_log) == 0, tag + " not configured: zero requests to Meta")
+    check(len(meta_cookies(ctx)) == 0, tag + " not configured: zero Meta cookies")
+    check(page.evaluate("window.metaPixel && window.metaPixel.enabled === false"),
+          tag + " not configured: metaPixel.enabled === false")
 
     # The footer control still works while the Pixel is off, and it must be
     # honest: there is nothing to opt in to, and no choice is stored.
     op = page.query_selector("[data-jx-consent-open]")
     check(op is not None and op.is_visible(),
-          tag + " default: footer Cookie settings control is visible")
+          tag + " not configured: footer Cookie settings control is visible")
     if op is not None:
         op.click()
         page.wait_for_timeout(600)
         ban = page.query_selector("#jx-consent")
-        check(ban is not None, tag + " default: footer control opens a banner")
+        check(ban is not None, tag + " not configured: footer control opens a banner")
         if ban is not None:
             btxt = (ban.inner_text() or "").lower()
             check("not active" in btxt,
-                  tag + " default: banner says the Meta Pixel is not active")
+                  tag + " not configured: banner says the Meta Pixel is not active")
             check(page.query_selector('[data-jx-consent="accept"]') is None and
                   page.query_selector('[data-jx-consent="decline"]') is None,
-                  tag + " default: banner offers no Accept/Decline while off")
+                  tag + " not configured: banner offers no Accept/Decline while off")
         check(page.evaluate("localStorage.getItem('jx_meta_consent')") is None,
-              tag + " default: no consent choice stored while the Pixel is off")
+              tag + " not configured: no consent choice stored while the Pixel is off")
     ctx.close()
 
     # --- B: with a Pixel ID, consent gates everything ---
@@ -249,6 +286,27 @@ def run_host(browser, host, full):
           tag + " decline: pixel never loaded")
     check(page.evaluate("window.metaPixel.hasConsent() === false"),
           tag + " decline: hasConsent() === false")
+    ctx.close()
+
+    # --- D: accepting with the REAL shipped Pixel ID initialises that ID ---
+    ctx = browser.new_context()
+    meta_log.clear()
+    ctx.route("**/*", router_factory(meta_log))
+    page = ctx.new_page()
+    page.goto(host, wait_until="domcontentloaded")
+    page.wait_for_timeout(2000)
+    if page.query_selector("#jx-consent") is not None:
+        page.click('[data-jx-consent="accept"]')
+        page.wait_for_timeout(2500)
+    calls_d = events(page)
+    check(any(c[:2] == ["init", REAL_PIXEL] for c in calls_d),
+          tag + " real ID: fbq init called with the shipped Pixel ID")
+    check(track_names(calls_d).count("PageView") == 1,
+          tag + " real ID: exactly one PageView")
+    check(len([m for m in meta_log if "fbevents.js" in m]) == 1,
+          tag + " real ID: fbevents.js requested exactly once")
+    check(len(meta_cookies(ctx)) == 0,
+          tag + " real ID: no Meta cookie set (the library is stubbed)")
     ctx.close()
 
 
