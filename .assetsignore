@@ -1,7 +1,9 @@
-# Development-only scripts. They live in the repo for the agent and for
-# James, but they must not be served to the public.
+# This file applies to Cloudflare WORKERS static assets. wrangler pages
+# deploy does NOT read it - the Pages deploy is staged by
+# ops/deploy-wedding.sh, which copies the site without scripts/ before
+# uploading. Both routes are kept so neither one is a single point of
+# failure.
 #
-# Wrangler reads this file and skips matching paths when uploading
-# (createAssetsIgnoreFunction in wrangler-dist/cli.js).
+# Do not rely on this file alone to hide a file from the public.
 
 /scripts/
