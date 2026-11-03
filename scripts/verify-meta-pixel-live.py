@@ -17,6 +17,9 @@ the PIPEDA disclosure on /privacy depends on:
   - a revisit fires exactly one PageView and does not re-request the library
   - declining never installs the library at all
   - the banner never covers the footer's "Cookie settings" control
+  - consent is bound to one Pixel ID, so a new ID asks again
+  - with the Pixel off, the footer's control explains that there is
+    nothing to opt in to and stores no choice
 
 Every Meta request is intercepted and served a local stub, so no real event
 ever leaves the machine and no Meta cookie is ever set.
@@ -121,6 +124,26 @@ def run_host(browser, host, full):
     check(page.evaluate("window.metaPixel && window.metaPixel.enabled === false"),
           tag + " default: metaPixel.enabled === false")
     check(len(errs) == 0, tag + " default: no JavaScript errors")
+
+    # The footer control still works while the Pixel is off, and it must be
+    # honest: there is nothing to opt in to, and no choice is stored.
+    op = page.query_selector("[data-jx-consent-open]")
+    check(op is not None and op.is_visible(),
+          tag + " default: footer Cookie settings control is visible")
+    if op is not None:
+        op.click()
+        page.wait_for_timeout(600)
+        ban = page.query_selector("#jx-consent")
+        check(ban is not None, tag + " default: footer control opens a banner")
+        if ban is not None:
+            btxt = (ban.inner_text() or "").lower()
+            check("not active" in btxt,
+                  tag + " default: banner says the Meta Pixel is not active")
+            check(page.query_selector('[data-jx-consent="accept"]') is None and
+                  page.query_selector('[data-jx-consent="decline"]') is None,
+                  tag + " default: banner offers no Accept/Decline while off")
+        check(page.evaluate("localStorage.getItem('jx_meta_consent')") is None,
+              tag + " default: no consent choice stored while the Pixel is off")
     ctx.close()
 
     # --- B: with a Pixel ID, consent gates everything ---
@@ -188,7 +211,26 @@ def run_host(browser, host, full):
         b2 = page2.query_selector("#jx-consent")
         check(b2 is not None and "jx-consent--hidden" not in (b2.get_attribute("class") or ""),
               tag + " revisit: footer Cookie settings reopens the banner")
+
+        # consent is stored WITH the Pixel ID it covers
+        stored = page2.evaluate("localStorage.getItem('jx_meta_consent')")
+        check(stored is not None and FAKE in stored,
+              tag + " revisit: consent is stored with the Pixel ID it covers")
         ctx.close()
+
+        # A new Pixel ID must ask again, even in the same browser.
+        ctx3 = browser.new_context()
+        ctx3.add_init_script("window.JX_META_PIXEL_ID = '987654321098765';")
+        page3 = ctx3.new_page()
+        page3.goto(host, wait_until="domcontentloaded")
+        page3.evaluate("localStorage.setItem('jx_meta_consent', 'granted|' + Date.now() + '|' + %r);" % FAKE)
+        page3.reload(wait_until="domcontentloaded")
+        page3.wait_for_timeout(1500)
+        check(page3.query_selector("#jx-consent") is not None,
+              tag + " new Pixel ID: consent banner appears again")
+        check(page3.evaluate("localStorage.getItem('jx_meta_consent')") is None,
+              tag + " new Pixel ID: the stale consent was cleared")
+        ctx3.close()
 
     # --- C: declining must never install the library ---
     ctx = browser.new_context()

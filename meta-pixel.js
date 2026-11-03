@@ -97,7 +97,15 @@
     var parts = raw.split('|');
     var state = parts[0];
     var at = parseInt(parts[1], 10) || 0;
+    var forId = parts[2] || '';
     if (!at || (Date.now() - at) > CONSENT_MAX_AGE_MS) {
+      storeRemove(CONSENT_KEY);
+      return null;
+    }
+    // Consent is granted for ONE Pixel ID. If the site's Pixel ID ever
+    // changes, the old answer no longer covers the new one, so we ask again
+    // instead of silently reusing a decision made for a different tracker.
+    if (forId !== PIXEL_ID) {
       storeRemove(CONSENT_KEY);
       return null;
     }
@@ -107,7 +115,7 @@
   }
 
   function writeConsent(state) {
-    storeSet(CONSENT_KEY, state + '|' + Date.now());
+    storeSet(CONSENT_KEY, state + '|' + Date.now() + '|' + PIXEL_ID);
   }
 
   /* ------------------------------------------------------------------ *
@@ -295,6 +303,25 @@
     '</div>';
 
   /**
+   * Shown when the footer control is used while the Pixel ID is still the
+   * placeholder. There is no optional tracking to opt in to yet, so the
+   * banner must not claim we are running a Meta Pixel.
+   */
+  var DISABLED_BANNER_HTML =
+    '<div class="jx-consent__inner">' +
+      '<p class="jx-consent__title" id="jx-consent-heading">Cookie settings</p>' +
+      '<p class="jx-consent__text">' +
+        'Meta Pixel is not active on this site at the moment, so there is ' +
+        'nothing to opt in to. We use Google Analytics to count visits, ' +
+        'and our host Cloudflare keeps standard server logs. ' +
+        '<a href="/privacy">Read the privacy policy</a>.' +
+      '</p>' +
+      '<div class="jx-consent__actions">' +
+        '<button type="button" class="jx-consent__btn" data-jx-consent="close">Close</button>' +
+      '</div>' +
+    '</div>';
+
+  /**
    * The banner is fixed to the bottom of the viewport, so without this it
    * covers whatever sits at the bottom of the page - including the footer's
    * own "Cookie settings" control, which would become unclickable. Reserve
@@ -328,14 +355,18 @@
     el.setAttribute('aria-modal', 'false');
     el.setAttribute('aria-live', 'polite');
     el.setAttribute('aria-labelledby', 'jx-consent-heading');
-    el.innerHTML = BANNER_HTML;
+    el.innerHTML = PIXEL_ENABLED ? BANNER_HTML : DISABLED_BANNER_HTML;
     document.body.appendChild(el);
 
     var buttons = el.querySelectorAll('[data-jx-consent]');
     for (var i = 0; i < buttons.length; i++) {
       (function (btn) {
         btn.addEventListener('click', function () {
-          if (btn.getAttribute('data-jx-consent') === 'accept') {
+          var action = btn.getAttribute('data-jx-consent');
+          if (action === 'close') {
+            // Nothing to consent to while the Pixel is off. No choice is
+            // stored, so a later Pixel ID still asks properly.
+          } else if (action === 'accept') {
             writeConsent('granted');
             loadPixel();
             firePageView();

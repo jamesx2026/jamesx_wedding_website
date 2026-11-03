@@ -1,0 +1,7 @@
+# Development-only scripts. They live in the repo for the agent and for
+# James, but they must not be served to the public.
+#
+# Wrangler reads this file and skips matching paths when uploading
+# (createAssetsIgnoreFunction in wrangler-dist/cli.js).
+
+/scripts/

@@ -19,6 +19,9 @@ asserts the behaviour the PIPEDA disclosure on /privacy depends on:
     confirmed the message was sent
   - the banner never covers the footer's "Cookie settings" control
   - with no Pixel ID set, nothing is requested and no banner is shown
+  - consent is bound to one Pixel ID, so a new ID asks again
+  - with the Pixel off, the footer's control explains that there is
+    nothing to opt in to and stores no choice
 
 Exit code 0 means every check passed. A fake 15-digit Pixel ID is used and
 every Meta request is intercepted, so no real event ever leaves the machine.
@@ -322,6 +325,81 @@ with sync_playwright() as p:
           page.evaluate("window.__jxFbqSet") is False)
     check('T7 pixel reports disabled',
           page.evaluate("window.metaPixel ? window.metaPixel.enabled : 'no-api'") is False)
+    ctx.close()
+
+    # ===== T8: consent belongs to one Pixel ID =====
+    ctx, log8 = new_ctx()
+    fb8 = []
+    ctx.route('**/*', make_router(fb8))
+    page = ctx.new_page()
+    page.goto(BASE + '/index.html', wait_until='load')
+    page.wait_for_timeout(700)
+    page.click('[data-jx-consent="accept"]')
+    page.wait_for_timeout(1200)
+    stored8 = page.evaluate("localStorage.getItem('jx_meta_consent')")
+    check('T8 consent is stored WITH the Pixel ID it covers',
+          stored8 is not None and FAKE_PIXEL in stored8, repr(stored8))
+    ctx.close()
+
+    # A visitor who consented to one Pixel must be asked again if the
+    # site's Pixel ID changes, because the old answer does not cover the
+    # new tracker.
+    ctx = browser.new_context()
+    ctx.add_init_script(INIT)
+    ctx.add_init_script("window.JX_META_PIXEL_ID = '" + FAKE_PIXEL + "';")
+    ctx.expose_binding('__jxTrackLog', lambda source, name, params: None)
+    page = ctx.new_page()
+    page.goto(BASE + '/index.html', wait_until='load')
+    page.wait_for_timeout(600)
+    page.click('[data-jx-consent="accept"]')
+    page.wait_for_timeout(900)
+    # Now change the Pixel ID and reload, the way a new Pixel would behave.
+    ctx2 = browser.new_context()
+    ctx2.add_init_script(INIT)
+    ctx2.add_init_script("window.JX_META_PIXEL_ID = '987654321098765';")
+    ctx2.expose_binding('__jxTrackLog', lambda source, name, params: None)
+    page2 = ctx2.new_page()
+    # carry the stored consent over, the way the same browser would
+    page2.goto(BASE + '/index.html', wait_until='load')
+    page2.evaluate("localStorage.setItem('jx_meta_consent', 'granted|' + Date.now() + '|" + FAKE_PIXEL + "')")
+    page2.reload(wait_until='load')
+    page2.wait_for_timeout(900)
+    check('T8 a NEW Pixel ID asks for consent again',
+          page2.locator('#jx-consent').is_visible())
+    check('T8 the stale consent was cleared',
+          page2.evaluate("localStorage.getItem('jx_meta_consent')") is None,
+          repr(page2.evaluate("localStorage.getItem('jx_meta_consent')")))
+    ctx.close()
+    ctx2.close()
+
+    # ===== T9: the footer control while the Pixel is OFF =====
+    ctx = browser.new_context()
+    ctx.add_init_script(INIT)
+    fb9 = []
+    ctx.route('**/*', make_router(fb9))
+    page = ctx.new_page()
+    page.goto(BASE + '/index.html', wait_until='load')
+    page.wait_for_timeout(700)
+    check('T9 no banner on load while the Pixel is off',
+          page.locator('#jx-consent').count() == 0)
+    page.click('[data-jx-consent-open]')
+    page.wait_for_timeout(600)
+    check('T9 footer control opens a banner while the Pixel is off',
+          page.locator('#jx-consent').is_visible())
+    body9 = page.locator('#jx-consent').inner_text()
+    check('T9 the banner does NOT claim a Meta Pixel is running',
+          'not active' in body9.lower(), repr(body9[:120]))
+    check('T9 the banner offers no Accept/Decline choice while off',
+          page.locator('[data-jx-consent="accept"]').count() == 0 and
+          page.locator('[data-jx-consent="decline"]').count() == 0)
+    page.click('[data-jx-consent="close"]')
+    page.wait_for_timeout(400)
+    check('T9 closing stores NO consent choice',
+          page.evaluate("localStorage.getItem('jx_meta_consent')") is None,
+          repr(page.evaluate("localStorage.getItem('jx_meta_consent')")))
+    check('T9 ZERO Meta requests while the Pixel is off', len(fb9) == 0, repr(fb9))
+    check('T9 fbq never installed while the Pixel is off',
+          page.evaluate("window.__jxFbqSet") is False)
     ctx.close()
 
     browser.close()

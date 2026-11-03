@@ -5,3 +5,8 @@
 # same-domain redirects, serving it directly removes a hop and any chance of
 # the redirect being misread. The filename and content must stay byte-exact.
 /googlee5120ba0c0a64b12.html  /googlee5120ba0c0a64b12  200
+
+# Dev scripts are excluded from the deployment (.assetsignore). If the edge
+# still holds a copy of one, send it to the site's own 404 rather than
+# serving the script.
+/scripts/*  /404.html  404
