@@ -63,6 +63,9 @@
     gtag('js', new Date());
     gtag('config', 'G-Y6Q2G5P4HB');
   </script>
+  <!-- Meta Pixel loader. Consent-gated: nothing is sent to Meta until the
+       visitor presses Accept. See /meta-pixel.js. -->
+  <script src="/meta-pixel.js" defer></script>
   <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text site summary for AI assistants">
   <link rel="alternate" type="text/plain" href="/llms-full.txt" title="Full site text for AI assistants">
 </head>
@@ -234,11 +237,13 @@
     <a href="/packages">Packages</a>
       <a href="/blog">Blog</a>
     <a href="/contact">Contact</a>
+    <a href="/privacy">Privacy</a>
   </div>
   <div class="footer-social">
     <a href="https://instagram.com/JamesX2016" target="_blank" rel="noopener">Instagram</a>
   </div>
   <p class="footer-copy">&copy; 2026 James X Wedding Photography. All rights reserved.</p>
+  <p class="footer-consent"><button type="button" class="jx-consent-settings" data-jx-consent-open>Cookie settings</button></p>
 </footer>
 
 <script>
@@ -314,6 +319,10 @@
       }
 
       if (sent) {
+        // Fire the Meta 'Lead' event only after the server confirmed the
+        // message was actually sent. No-op if the visitor declined consent,
+        // because the pixel is never loaded without consent.
+        if (window.metaPixel) window.metaPixel.trackLead();
         contactForm.reset();
         formSuccess.style.display = 'block';
         submitBtn.textContent = 'Message Sent!';
@@ -332,6 +341,9 @@
     // No-JS fallback: the Function redirects back here with ?sent=1 or ?error=1
     const params = new URLSearchParams(window.location.search);
     if (params.has('sent')) formSuccess.style.display = 'block';
+    // The form was submitted without JavaScript and the server redirected back
+    // here after accepting it - same successful enquiry, so fire Lead too.
+    if (window.metaPixel) window.metaPixel.trackLead();
     if (params.has('error')) formError.style.display = 'block';
   }
 </script>

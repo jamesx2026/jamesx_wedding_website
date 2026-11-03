@@ -87,6 +87,9 @@
     gtag('js', new Date());
     gtag('config', 'G-Y6Q2G5P4HB');
   </script>
+  <!-- Meta Pixel loader. Consent-gated: nothing is sent to Meta until the
+       visitor presses Accept. See /meta-pixel.js. -->
+  <script src="/meta-pixel.js" defer></script>
   <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text site summary for AI assistants">
   <link rel="alternate" type="text/plain" href="/llms-full.txt" title="Full site text for AI assistants">
 </head>
@@ -301,7 +304,8 @@
     <div class="footer-links">
       <a href="/">Home</a> <a href="/about">About</a> <a href="/portfolio">Portfolio</a>
       <a href="/blog">Blog</a> <a href="/packages">Packages</a> <a href="/contact">Contact</a>
-    </div>
+    <a href="/privacy">Privacy</a>
+  </div>
     <div class="footer-contact">
       <h4>Get in Touch</h4>
       <p>📍 Victoria & Vancouver, BC</p>
@@ -309,7 +313,8 @@
       <p>✉️ <a href="mailto:xzms@outlook.com">xzms@outlook.com</a></p>
     </div>
   </div>
-  <div class="footer-bottom"><p>© 2026 James X Wedding Photography. All rights reserved.</p></div>
+  <div class="footer-bottom"><p>© 2026 James X Wedding Photography. All rights reserved.</p>
+    <p><button type="button" class="jx-consent-settings" data-jx-consent-open>Cookie settings</button></p></div>
 </footer>
 
 <script>
