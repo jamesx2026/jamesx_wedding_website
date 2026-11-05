@@ -86,11 +86,30 @@ if meta_text:
 
 
 # === Rule 4: hero at position #1 (first <img> after the lead) ===
+# The intent is POSITIONAL: the first photo after the lead must be the
+# article's hero. Testing the filename for "hero" only works for the 8
+# articles whose hero file carries a -hero suffix, and false-fails on the
+# 2 legacy ones (brennan-ade, joe-annie) whose hero uses a plain
+# filename. So compare by IDENTITY against the blog card image, and fall
+# back to the filename heuristic only when there is no card image.
 lead_end = text.find('</p>', text.find('class="article-lead"'))
 first_img_m = re.search(r'<img src="\.\./photos/web/([^"]+)"', text[lead_end:])
 first_img = first_img_m.group(1) if first_img_m else None
-if first_img and "hero" not in first_img.lower():
-    fail(4, f"first photo after lead is '{first_img}', not a hero file — hero must be position #1")
+card_img_name = None
+_blog_f = REPO / "blog.html"
+if _blog_f.exists():
+    _bm = re.search(
+        rf'<a href="articles/{re.escape(ARTICLE.stem)}(?:\.html)?"[^>]*>.*?<img src="([^"]+)"',
+        _blog_f.read_text(), re.DOTALL)
+    if _bm:
+        card_img_name = _bm.group(1).rsplit("/", 1)[-1]
+if first_img:
+    if card_img_name:
+        if first_img.rsplit("/", 1)[-1] != card_img_name:
+            fail(4, f"first photo after lead is '{first_img}' but the blog card's hero is "
+                    f"'{card_img_name}' - hero must be position #1")
+    elif "hero" not in first_img.lower():
+        fail(4, f"first photo after lead is '{first_img}', not a hero file - hero must be position #1")
 
 
 # === Rule 5: no duplicate hero in body (exactly 1 hero occurrence) ===
@@ -101,9 +120,16 @@ if len(hero_in_body) > 1:
 
 
 # === Rule 6: blog card exists in blog.html with a real image path ===
+# Accept BOTH href conventions. The repo currently links 4 cards as
+# "articles/<slug>.html" and 6 as "articles/<slug>"; both resolve live
+# (Cloudflare serves the .html file for the extensionless path), so matching
+# only one form flagged 6 correctly-linked articles as violations. The
+# intent of the rule is unchanged: a card must point at THIS article and
+# carry a real photos/web image.
 blog = (REPO / "blog.html").read_text() if (REPO / "blog.html").exists() else ""
+stem = re.escape(ARTICLE.stem)
 card_m = re.search(
-    rf'<a href="articles/{ARTICLE.name}"[^>]*>.*?<img src="([^"]+)"',
+    rf'<a href="articles/{stem}(?:\.html)?"[^>]*>.*?<img src="([^"]+)"',
     blog, re.DOTALL
 )
 if not card_m:
