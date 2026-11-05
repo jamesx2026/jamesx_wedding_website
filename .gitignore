@@ -2,3 +2,6 @@
 # Python bytecode from local test runs
 __pycache__/
 *.pyc
+
+# Cloudflare deploy tool cache - carries the account id and project metadata
+.wrangler/
