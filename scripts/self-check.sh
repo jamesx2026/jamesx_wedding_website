@@ -33,6 +33,8 @@ HTTP=$(curl -sIL "https://jamesx-wedding-website.pages.dev/articles/marina-and-f
 echo "  marina+franco: $HTTP"
 HTTP=$(curl -sIL "https://jamesx-wedding-website.pages.dev/articles/james-and-julianas-pre-wedding.html?v=$(date +%s)" 2>&1 | grep -iE "HTTP/" | tail -1)
 echo "  james+juliana: $HTTP"
+HTTP=$(curl -sIL "https://jamesx-wedding-website.pages.dev/articles/jason-and-seikos-wedding.html?v=$(date +%s)" 2>&1 | grep -iE "HTTP/" | tail -1)
+echo "  jason+seiko: $HTTP"
 echo ""
 
 # 5. Check for recent download/processing state
@@ -50,18 +52,32 @@ echo ""
 
 # 6. Check culling page live status
 echo "[culling pages: live check]"
-HTTP=$(curl -sIL "https://joe-annie-culling.pages.dev/?v=$(date +%s)" 2>&1 | grep -iE "HTTP/" | tail -1)
-echo "  joe-annie-culling: $HTTP"
-HTTP=$(curl -sIL "https://sacha-brandon-culling.pages.dev/?v=$(date +%s)" 2>&1 | grep -iE "HTTP/" | tail -1)
-echo "  sacha-brandon-culling: $HTTP"
-HTTP=$(curl -sIL "https://mj-and-antelito-culling.pages.dev/?v=$(date +%s)" 2>&1 | grep -iE "HTTP/" | tail -1)
-echo "  mj-and-antelito-culling: $HTTP"
-HTTP=$(curl -sIL "https://marina-franco-culling.pages.dev/?v=$(date +%s)" 2>&1 | grep -iE "HTTP/" | tail -1)
-echo "  marina-franco-culling: $HTTP"
-HTTP=$(curl -sIL "https://james-juliana-culling.pages.dev/?v=$(date +%s)" 2>&1 | grep -iE "HTTP/" | tail -1)
-echo "  james-juliana-culling: $HTTP"
-HTTP=$(curl -sIL "https://ozzy-jessica-culling.pages.dev/?v=$(date +%s)" 2>&1 | grep -iE "HTTP/" | tail -1)
-echo "  ozzy-jessica-culling: $HTTP"
+# Culling projects are their own Cloudflare Pages projects and can reject a
+# non-browser agent with a 403, so they are probed with a browser UA.
+# A project whose DNS no longer resolves prints "no DNS" instead of a blank
+# line, so a retired picker reads as retired rather than as a hang.
+UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+culling_probe() {
+  local name="$1" code ec
+  code=$(curl -sIL --max-time 15 -A "$UA" -o /dev/null -w '%{http_code}' "https://${name}.pages.dev/?v=$(date +%s)" 2>/dev/null)
+  ec=$?
+  if [ "$code" = "000" ]; then
+    case "$ec" in
+      6)  echo "  ${name}: no DNS record (project retired or never existed)" ;;
+      28) echo "  ${name}: timed out after 15s" ;;
+      *)  echo "  ${name}: unreachable (curl exit ${ec})" ;;
+    esac
+  else
+    echo "  ${name}: HTTP $code"
+  fi
+}
+culling_probe joe-annie-culling
+culling_probe sacha-brandon-culling
+culling_probe mj-and-antelito-culling
+culling_probe marina-franco-culling
+culling_probe james-juliana-culling
+culling_probe ozzy-jessica-culling
+culling_probe jason-seiko-culling
 echo ""
 
 # 7. Memory check
