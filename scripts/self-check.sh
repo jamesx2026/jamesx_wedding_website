@@ -35,6 +35,8 @@ HTTP=$(curl -sIL "https://jamesx-wedding-website.pages.dev/articles/james-and-ju
 echo "  james+juliana: $HTTP"
 HTTP=$(curl -sIL "https://jamesx-wedding-website.pages.dev/articles/jason-and-seikos-wedding.html?v=$(date +%s)" 2>&1 | grep -iE "HTTP/" | tail -1)
 echo "  jason+seiko: $HTTP"
+HTTP=$(curl -sIL "https://jamesx-wedding-website.pages.dev/articles/jordan-and-jennifers-engagement.html?v=$(date +%s)" 2>&1 | grep -iE "HTTP/" | tail -1)
+echo "  jordan+jennifer: $HTTP"
 echo ""
 
 # 5. Check for recent download/processing state
@@ -78,6 +80,7 @@ culling_probe marina-franco-culling
 culling_probe james-juliana-culling
 culling_probe ozzy-jessica-culling
 culling_probe jason-seiko-culling
+culling_probe jordan-and-jennifers-engagement-culling
 echo ""
 
 # 7. Memory check
