@@ -74,7 +74,7 @@ Allow: /
 
 # LLM / AI site guidance
 # Plain-text summary of services, pricing and FAQ for AI crawlers.
-Llms-Txt: https://www.jamesxvision.com/llms.txt
+# https://www.jamesxvision.com/llms.txt
 
 # Sitemap
 Sitemap: https://www.jamesxvision.com/sitemap.xml
