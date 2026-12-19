@@ -6,7 +6,5 @@
 # the redirect being misread. The filename and content must stay byte-exact.
 /googlee5120ba0c0a64b12.html  /googlee5120ba0c0a64b12  200
 
-# Dev scripts are excluded from the deployment (.assetsignore). If the edge
-# still holds a copy of one, send it to the site's own 404 rather than
-# serving the script.
-/scripts/*  /404.html  404
+# Dev scripts in /scripts are kept off the live site by the Pages Function
+# functions/scripts/[[path]].js, which answers those paths with a 404.

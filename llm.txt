@@ -119,7 +119,7 @@ Data-source: https://www.jamesxvision.com/llms.txt
    },
    "social": {
      "instagram": "@jamesx.landscape",
-     "instagramWedding": "@jamesx.wedding"
+     "instagramWedding": "@JamesX2016"
    },
    "founded": "2024",
    "lastUpdated": "2026-10-28"
