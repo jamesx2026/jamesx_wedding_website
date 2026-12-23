@@ -163,6 +163,11 @@
         </div>
 
         <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="778-555-1234" autocomplete="tel">
+        </div>
+
+        <div class="form-group">
           <label for="how-heard">How Did You Find Me?</label>
           <select id="how-heard" name="how-heard">
             <option value="" disabled selected>Select one...</option>
@@ -285,6 +290,7 @@
       // Build a prefilled mailto fallback so a failed send never loses the inquiry
       const name = (data.get('name') || '').toString().trim();
       const email = (data.get('email') || '').toString().trim();
+      const phone = (data.get('phone') || '').toString().trim();
       const heard = (data.get('how-heard') || '').toString().trim();
       const message = (data.get('message') || '').toString().trim();
       const subject = 'Wedding inquiry — ' + (name || 'website form');
@@ -293,6 +299,7 @@
         '',
         'Name: ' + name,
         'Email: ' + email,
+        phone ? 'Phone: ' + phone : '',
         heard ? 'How I found you: ' + heard : '',
         '',
         '(Sent from the contact form fallback)'

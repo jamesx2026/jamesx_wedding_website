@@ -15,7 +15,7 @@
 const APPS_SCRIPT_URL =
   'https://script.google.com/macros/s/AKfycbzNh76tue4AsBSUuFw2aXDUYJ0ZASkQrJscudaYmWMjuHVHKFj7W6V81yG5zahN6UDHFg/exec';
 
-const LIMITS = { name: 120, email: 160, message: 5000, howHeard: 60 };
+const LIMITS = { name: 120, email: 160, message: 5000, howHeard: 60, phone: 40 };
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 // Friendly labels for the "how did you find me" dropdown, so the email James
@@ -80,6 +80,7 @@ export async function onRequest(context) {
   const value = (key) => (form.get(key) || '').toString().trim();
   const name = value('name');
   const email = value('email');
+  const phone = value('phone');
   const message = value('message');
   const howHeard = value('how-heard');
   const honeypot = value('company'); // hidden field — humans never fill this
@@ -93,7 +94,8 @@ export async function onRequest(context) {
     return respond(request, 400, false, 'That email address looks incorrect.');
   }
   if (name.length > LIMITS.name || email.length > LIMITS.email ||
-      message.length > LIMITS.message || howHeard.length > LIMITS.howHeard) {
+      message.length > LIMITS.message || howHeard.length > LIMITS.howHeard ||
+      phone.length > LIMITS.phone) {
     return respond(request, 400, false, 'That message is a little too long — please shorten it.');
   }
 
@@ -109,6 +111,14 @@ export async function onRequest(context) {
     message,
     'how-heard': howHeardLabel(howHeard)
   });
+  if (phone) payload.set('phone', phone);
+  // The Apps Script email template renders a fixed set of labelled lines.
+  // 'phone' is forwarded as its own parameter AND appended to the message
+  // body, so the number reaches the inquiry whether or not the template
+  // has a dedicated Phone line of its own.
+  if (phone) {
+    payload.set('message', message + '\n\nPhone: ' + phone);
+  }
 
   let upstreamStatus = 0;
   try {
@@ -135,7 +145,7 @@ export async function onRequest(context) {
   // Full submission record — visible via `wrangler pages deployment tail` or dashboard logs
   log({
     event: 'contact_submitted',
-    name, email, howHeard,
+    name, email, howHeard, phone,
     messageLength: message.length,
     upstreamStatus,
     ip,
